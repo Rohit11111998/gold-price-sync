@@ -1,0 +1,14 @@
+{
+  "name": "gold-price-sync",
+  "version": "1.0.0",
+  "description": "Auto-update Shopify jewellery prices from the live gold & silver rate",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "setup": "node src/setup-definitions.js",
+    "export": "node src/export-template.js",
+    "import": "node src/import-specs.js",
+    "preview": "node src/update-prices.js --dry-run",
+    "sync": "node src/update-prices.js"
+  }
+}

@@ -1,0 +1,45 @@
+name: Sync gold prices
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # every 30 minutes (GitHub may delay runs by a few minutes)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview only (no price changes)"
+        type: boolean
+        default: false
+      first_run:
+        description: "First run / catch-up: allow price jumps bigger than MAX_CHANGE_PCT"
+        type: boolean
+        default: false
+
+concurrency: { group: price-sync, cancel-in-progress: false }
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node src/update-prices.js
+        env:
+          SHOPIFY_SHOP: ${{ secrets.SHOPIFY_SHOP }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          SHOPIFY_ACCESS_TOKEN: ${{ secrets.SHOPIFY_ACCESS_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          PRODUCT_TAG: ${{ vars.PRODUCT_TAG }}
+          STORE_CURRENCY: ${{ vars.STORE_CURRENCY }}
+          GOLD_PREMIUM_PCT: ${{ vars.GOLD_PREMIUM_PCT }}
+          SILVER_PREMIUM_PCT: ${{ vars.SILVER_PREMIUM_PCT }}
+          GST_PCT: ${{ vars.GST_PCT }}
+          PRICES_INCLUDE_GST: ${{ vars.PRICES_INCLUDE_GST }}
+          ROUND_TO: ${{ vars.ROUND_TO }}
+          MIN_CHANGE_PCT: ${{ vars.MIN_CHANGE_PCT }}
+          MAX_CHANGE_PCT: ${{ inputs.first_run && '100000' || vars.MAX_CHANGE_PCT }}
+          CLEAR_COMPARE_AT: ${{ vars.CLEAR_COMPARE_AT }}
+          GOLD_RATE_24K_PER_10G: ${{ vars.GOLD_RATE_24K_PER_10G }}
+          SILVER_RATE_PER_KG: ${{ vars.SILVER_RATE_PER_KG }}
