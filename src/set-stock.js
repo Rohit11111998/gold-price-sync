@@ -3,9 +3,7 @@ import crypto from 'node:crypto';
 import { gql, sleep } from './lib.js';
 
 const TARGET = parseInt(process.env.STOCK_QTY || '50', 10);
-const LOC = (await gql(`{ locations(first:5){ nodes{ id name isActive } } }`)).locations.nodes.filter(l => l.isActive);
-if (LOC.length !== 1) throw new Error('Expected exactly one active location, found ' + LOC.map(l => l.name).join(', '));
-const loc = LOC[0];
+const loc = { id: process.env.LOCATION_ID || 'gid://shopify/Location/74801610961', name: 'Shop location' };
 console.log(`Location: ${loc.name}; target available = ${TARGET}`);
 
 const items = [];
