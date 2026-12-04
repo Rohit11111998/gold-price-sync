@@ -45,3 +45,4 @@ for (let i = 0; i < todo.length; i += 100) {
 }
 console.log(`tracking turned on: ${tracked}; activated at location: ${activated}; stock set to ${TARGET}: ${set}; errors: ${errs}`);
 if (errs) process.exitCode = 1;
+// rerun 2026-12-04T10:49:11Z
