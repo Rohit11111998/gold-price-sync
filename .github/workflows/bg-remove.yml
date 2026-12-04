@@ -1,0 +1,37 @@
+name: Remove image backgrounds
+on:
+  push:
+    branches: [bg-remove]
+    paths: [.github/workflows/bg-remove.yml]
+permissions: { contents: write }
+jobs:
+  rembg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install "rembg[cpu]" pillow
+      - name: Download and cut out
+        run: |
+          mkdir -p cutouts
+          for s in 098 038 030; do
+            curl -sSfL -o in-$s.png "https://cdn.shopify.com/s/files/1/0681/2683/4897/files/VV-ER-18-VVS-$s-A-1.png"
+            rembg i -m isnet-general-use -a in-$s.png cutouts/VV-ER-18-VVS-$s-A-1-cutout.png
+          done
+          python - <<'PY'
+          from PIL import Image
+          import glob
+          for f in glob.glob('cutouts/*-cutout.png'):
+              im = Image.open(f).convert('RGBA')
+              bb = im.getbbox(); im = im.crop(bb)
+              side = int(max(im.size) * 1.25)
+              out = Image.new('RGBA', (side, side), (0, 0, 0, 0))
+              out.paste(im, ((side - im.width) // 2, (side - im.height) // 2), im)
+              out.resize((1600, 1600), Image.LANCZOS).save(f, optimize=True)
+              print(f, out.size)
+          PY
+      - run: |
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git add cutouts && git commit -m "Background-removed images" && git push
