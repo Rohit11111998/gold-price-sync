@@ -1,0 +1,25 @@
+name: Enable pricing
+on:
+  push:
+    branches: [enable-pricing]
+    paths: [src/enable-pricing.js, .github/workflows/enable-pricing.yml]
+concurrency: { group: price-sync, cancel-in-progress: false }
+jobs:
+  enable:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      SHOPIFY_SHOP: ${{ secrets.SHOPIFY_SHOP }}
+      SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+      SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+      SHOPIFY_ACCESS_TOKEN: ${{ secrets.SHOPIFY_ACCESS_TOKEN }}
+      DIAMOND_RATE_PER_CT: "100000"
+      MAKING_PCT: "20"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node src/enable-pricing.js
+      - run: node src/update-prices.js
+        env:
+          MAX_CHANGE_PCT: "100000"
