@@ -1,2 +1,2 @@
 DRY_RUN=false
-LIMIT=1
+LIMIT=0
