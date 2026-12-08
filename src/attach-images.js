@@ -1,43 +1,38 @@
-// Attach SKU-named Files (e.g. VV-FR-18-VVS-12-061-A-3.png) to matching products, in order.
+// Attach SKU-named images from Files to matching products (no files scope needed):
+// probes https://cdn.shopify.com/.../files/<SKU>-<n>.<ext> and adds found images as product media, in order.
 import { CFG, gql, sleep } from './lib.js';
-const SINCE = process.env.SINCE || '2026-12-08T00:00:00Z';
-const keyFromSku = s => { const p = (s || '').toUpperCase().split('-'); return p.length >= 6 ? `${p[0]}-${p[1]}|${p.slice(4, -1).join('-')}` : null; };
+const CDN = 'https://cdn.shopify.com/s/files/1/0681/2683/4897/files/';
+const EXTS = ['png', 'jpg', 'jpeg', 'webp', 'PNG', 'JPG', 'heic', 'HEIC'];
+const exists = async u => { try { const r = await fetch(u, { method: 'HEAD' }); return r.ok; } catch { return false; } };
+const baseSku = s => { const p = (s || '').split('-'); if (p.length < 6) return null; return [p[0], p[1], '18', 'VVS', ...p.slice(4, -1)].join('-'); };
+const stem = u => decodeURIComponent(u.split('/').pop().split('?')[0]).replace(/\.[^.]+$/, '').replace(/_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f-]{20,}$/i, '').toUpperCase();
 
-// files
-const files = new Map(); let after = null, nf = 0;
+let after = null, products = 0, added = 0, errors = 0, withImgs = 0;
 do {
-  const d = await gql(`query($a:String,$q:String){ files(first:250, after:$a, query:$q){ pageInfo{hasNextPage endCursor} nodes{ ... on MediaImage{ id image{ url } } } } }`, { a: after, q: `created_at:>=${SINCE}` });
-  for (const f of d.files.nodes) {
-    if (!f.id || !f.image) continue;
-    const name = decodeURIComponent(f.image.url.split('/').pop().split('?')[0]);
-    const m = name.match(/^(.*)-(\d+)\.(\w+)$/); if (!m) continue;
-    const p = m[1].toUpperCase().split('-'); if (p.length < 6) continue;
-    const key = `${p[0]}-${p[1]}|${p.slice(4).join('-')}`;
-    if (!files.has(key)) files.set(key, []);
-    files.get(key).push({ id: f.id, k: +m[2], heic: /heic|heif/i.test(m[3]), name }); nf++;
-  }
-  after = d.files.pageInfo.hasNextPage ? d.files.pageInfo.endCursor : null;
-} while (after);
-console.log(`Files since ${SINCE}: ${nf} across ${files.size} SKUs`);
-
-// products
-let matched = 0, attached = 0, errors = 0; const used = new Set(); after = null;
-do {
-  const d = await gql(`query($a:String){ products(first:100, after:$a, query:"status:active"){ pageInfo{hasNextPage endCursor} nodes{ id handle variants(first:1){ nodes{ sku } } media(first:50){ nodes{ id } } } } }`, { a: after });
+  const d = await gql(`query($a:String){ products(first:50, after:$a, query:"status:active"){ pageInfo{hasNextPage endCursor}
+    nodes{ id handle variants(first:1){ nodes{ sku } } media(first:50){ nodes{ preview{ image{ url } } } } } } }`, { a: after });
   for (const p of d.products.nodes) {
-    const key = keyFromSku(p.variants.nodes[0]?.sku); const list = key && files.get(key); if (!list) continue;
-    used.add(key); matched++;
-    const have = new Set(p.media.nodes.map(m => m.id));
-    const todo = list.filter(f => !have.has(f.id)).sort((a, b) => (a.heic - b.heic) || (a.k - b.k));
-    if (!todo.length) continue;
-    if (CFG.dryRun) { console.log(p.handle, todo.map(f => f.name).join(', ')); continue; }
-    for (const f of todo) {
-      const r = await gql(`mutation($f:[FileUpdateInput!]!){ fileUpdate(files:$f){ userErrors{ message } } }`, { f: [{ id: f.id, referencesToAdd: [p.id] }] });
-      if (r.fileUpdate.userErrors.length) { errors++; console.error(p.handle, f.name, JSON.stringify(r.fileUpdate.userErrors)); } else attached++;
-      await sleep(120);
+    products++;
+    const sku = baseSku(p.variants.nodes[0]?.sku); if (!sku) continue;
+    const have = new Set(p.media.nodes.map(m => m.preview?.image?.url).filter(Boolean).map(stem));
+    const found = [];
+    for (let k = 1; k <= 10; k++) {
+      let hit = null;
+      for (const e of EXTS) { const u = `${CDN}${sku}-${k}.${e}`; if (await exists(u)) { hit = { u, k, heic: /heic/i.test(e), stem: `${sku}-${k}`.toUpperCase() }; break; } }
+      if (!hit) { if (k > 1) break; else continue; }
+      found.push(hit);
     }
+    if (!found.length) continue;
+    withImgs++;
+    const todo = found.filter(f => !have.has(f.stem)).sort((a, b) => (a.heic - b.heic) || (a.k - b.k));
+    if (!todo.length) continue;
+    if (CFG.dryRun) { console.log(`${p.handle}: +${todo.map(f => f.stem.split('-').pop() + (f.heic ? 'h' : '')).join(',')} (has ${have.size})`); added += todo.length; continue; }
+    const r = await gql(`mutation($id:ID!,$m:[CreateMediaInput!]!){ productCreateMedia(productId:$id, media:$m){ mediaUserErrors{ message } } }`,
+      { id: p.id, m: todo.map(f => ({ originalSource: f.u, mediaContentType: 'IMAGE', alt: '' })) });
+    const ue = r.productCreateMedia.mediaUserErrors;
+    if (ue.length) { errors++; console.error(p.handle, JSON.stringify(ue).slice(0, 300)); } else added += todo.length;
+    await sleep(300);
   }
   after = d.products.pageInfo.hasNextPage ? d.products.pageInfo.endCursor : null;
 } while (after);
-const unmatched = [...files.keys()].filter(k => !used.has(k));
-console.log(`Products matched ${matched} | images attached ${attached} | errors ${errors} | unmatched SKUs ${unmatched.length}: ${unmatched.join(' ')}`);
+console.log(`Scanned ${products} | products with SKU images ${withImgs} | images ${CFG.dryRun ? 'to add' : 'added'} ${added} | errors ${errors}`);
