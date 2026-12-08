@@ -1,3 +1,2 @@
-DRY_RUN=false
-LIMIT=0
-SCRIPT=reorder-variants
+DRY_RUN=true
+SCRIPT=collections
