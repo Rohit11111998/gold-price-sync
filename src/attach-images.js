@@ -3,7 +3,8 @@
 import { CFG, gql, sleep } from './lib.js';
 const CDN = 'https://cdn.shopify.com/s/files/1/0681/2683/4897/files/';
 const EXTS = ['png', 'jpg', 'jpeg', 'webp', 'PNG', 'JPG', 'heic', 'HEIC'];
-const exists = async u => { try { const r = await fetch(u, { method: 'HEAD' }); return r.ok; } catch { return false; } };
+const exists = async u => { try { const r = await fetch(u, { method: 'HEAD', signal: AbortSignal.timeout(6000) }); return r.ok; } catch { return false; } };
+const probe = async (sku, k) => { const res = await Promise.all(EXTS.map(e => exists(`${CDN}${sku}-${k}.${e}`).then(ok => ok ? e : null))); const e = res.find(Boolean); return e ? { u: `${CDN}${sku}-${k}.${e}`, k, heic: /heic/i.test(e), stem: `${sku}-${k}`.toUpperCase() } : null; };
 const baseSku = s => { const p = (s || '').split('-'); if (p.length < 6) return null; return [p[0], p[1], '18', 'VVS', ...p.slice(4, -1)].join('-'); };
 const stem = u => decodeURIComponent(u.split('/').pop().split('?')[0]).replace(/\.[^.]+$/, '').replace(/_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f-]{20,}$/i, '').toUpperCase();
 
@@ -17,8 +18,7 @@ do {
     const have = new Set(p.media.nodes.map(m => m.preview?.image?.url).filter(Boolean).map(stem));
     const found = [];
     for (let k = 1; k <= 10; k++) {
-      let hit = null;
-      for (const e of EXTS) { const u = `${CDN}${sku}-${k}.${e}`; if (await exists(u)) { hit = { u, k, heic: /heic/i.test(e), stem: `${sku}-${k}`.toUpperCase() }; break; } }
+      const hit = await probe(sku, k);
       if (!hit) { if (k > 1) break; else continue; }
       found.push(hit);
     }
