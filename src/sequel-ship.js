@@ -138,6 +138,17 @@ async function main() {
   if (missing.length) { console.log('MISSING SCOPES:', missing.join(', ')); if (!DRY) process.exit(1); }
   if (!DRY && !S.token) { console.log('SEQUEL_TOKEN not set'); process.exit(1); }
 
+  if (process.env.MAKE_TEST_ORDER === 'true') {
+    const d = await gql(`mutation($o: OrderCreateOrderInput!) { orderCreate(order: $o, options:{inventoryBehaviour: BYPASS, sendReceipt:false}) { order { id name } userErrors { field message } } }`, { o: {
+      test: true, currency: 'INR', financialStatus: 'PAID', tags: [S.shipTag, 'sequel-test'], note: 'TEST ORDER – Sequel integration test',
+      email: process.env.TEST_EMAIL || undefined,
+      lineItems: [{ variantId: process.env.TEST_VARIANT, quantity: 1 }],
+      shippingAddress: { firstName: 'Test', lastName: 'Customer', address1: 'Flat 101, Test Residency, Road No 12', address2: 'Banjara Hills', city: 'Hyderabad', provinceCode: 'TS', countryCode: 'IN', zip: '500034', phone: '+919876543210' },
+      transactions: [{ kind: 'SALE', status: 'SUCCESS', gateway: 'manual', test: true, amountSet: { shopMoney: { amount: process.env.TEST_AMOUNT || '22110.00', currencyCode: 'INR' } } }],
+    } });
+    console.log('Test order:', JSON.stringify(d.orderCreate));
+    await sleep(3000);
+  }
   const orders = await findOrders();
   console.log(`${orders.length} order(s) to process`);
   const report = [];
