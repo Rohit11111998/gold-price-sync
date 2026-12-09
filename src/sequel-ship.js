@@ -105,16 +105,17 @@ async function sequel(path, body) {
 
 async function serviceable(pin) {
   try {
-    const j = await sequel('/api/checkServiceability', { token: S.token, pincode: pin });
+    const j = await sequel('/api/checkServiceability', { token: S.token, pin_code: pin });
     return j;
   } catch (e) { return { error: e.message }; }
 }
 
-async function fulfil(o, docket) {
+async function fulfil(o, docket, link) {
   const fos = o.fulfillmentOrders.nodes.filter(f => f.status === 'OPEN' || f.status === 'IN_PROGRESS');
   if (!fos.length) throw new Error('no open fulfillment order');
   const trackingInfo = { number: docket, company: 'Sequel Logistics' };
-  if (S.trackUrl) trackingInfo.url = S.trackUrl.replace('{docket}', docket);
+  const url = link || (S.trackUrl && S.trackUrl.replace('{docket}', docket)) || `${S.endpoint}/track/${docket}`;
+  trackingInfo.url = url;
   const d = await gql(`mutation($f: FulfillmentInput!) { fulfillmentCreate(fulfillment: $f) { fulfillment { id status } userErrors { field message } } }`, {
     f: { notifyCustomer: true, trackingInfo, lineItemsByFulfillmentOrder: fos.map(f => ({ fulfillmentOrderId: f.id })) },
   });
@@ -157,13 +158,13 @@ async function main() {
     try {
       const j = await sequel('/api/shipment/create', p);
       if (String(j.status) !== 'true') throw new Error(`${j.message || 'error'} ${JSON.stringify(j.errorInfo || j).slice(0, 400)}`);
-      const docket = j.data.docketNumber || j.data.docket_number;
+      const docket = j.data.docket_number || j.data.docketNumber;
       row.docket = docket;
       if (j.data.docket_print) {
         const pdf = await fetch(j.data.docket_print);
         if (pdf.ok) fs.writeFileSync(`${OUT}/${o.name.replace('#', '')}-${docket}.pdf`, Buffer.from(await pdf.arrayBuffer()));
       }
-      await fulfil(o, docket);
+      await fulfil(o, docket, j.data.tracking_link);
       await mark(o, { add: [S.doneTag], remove: [S.shipTag, S.failTag], note: `Sequel docket ${docket} (BRN ${j.data.brn || '-'}, est. delivery ${j.data.estiimated_delivery || j.data.estimated_delivery || '-'})` });
       console.log(`${o.name}: booked docket ${docket}`);
     } catch (e) {
