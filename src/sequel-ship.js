@@ -36,7 +36,6 @@ async function scopes() {
 const ORDER_FIELDS = `id name tags note createdAt displayFinancialStatus displayFulfillmentStatus
   currentTotalPriceSet { shopMoney { amount } }
   shippingAddress { name firstName lastName address1 address2 city province zip phone }
-  customer { firstName lastName defaultPhoneNumber { phoneNumber } }
   phone
   lineItems(first: 50) { nodes { name quantity sku variant { id
     w: metafield(namespace: "pricing", key: "weight_g") { value }
@@ -61,7 +60,7 @@ function buildPayload(o) {
   // Sequel needs 1–9999 g; packaging adds weight, so gross never below net + 20 g box allowance.
   net = Math.min(9999, Math.max(1, Math.round(net)));
   gross = Math.min(9999, Math.max(net + 20, Math.round(gross) + 20));
-  const name = a.name || [a.firstName, a.lastName].filter(Boolean).join(' ') || [o.customer?.firstName, o.customer?.lastName].join(' ');
+  const name = a.name || [a.firstName, a.lastName].filter(Boolean).join(' ');
   const line1 = [a.address1].filter(Boolean).join(', ');
   const line2 = [a.address2, a.city, a.province].filter(Boolean).join(', ');
   return {
@@ -76,7 +75,7 @@ function buildPayload(o) {
       address_line2: cut(line2),
       pinCode: String(a.zip || '').replace(/\D/g, ''),
       auth_receiver_name: cut(name),
-      auth_receiver_phone: phone10(a.phone || o.phone || o.customer?.defaultPhoneNumber?.phoneNumber),
+      auth_receiver_phone: phone10(a.phone || o.phone),
     },
     net_weight: String(net),
     gross_weight: String(gross),
