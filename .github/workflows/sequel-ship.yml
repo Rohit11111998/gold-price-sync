@@ -1,0 +1,43 @@
+name: Sequel shipments
+
+on:
+  schedule:
+    - cron: "*/15 3-16 * * *"   # every 15 min, 08:30–22:15 IST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Preview only (no booking)"
+        type: boolean
+        default: true
+  push:
+    paths: [sequel-config.txt]
+
+concurrency: { group: sequel-ship, cancel-in-progress: false }
+
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          if [ -f sequel-config.txt ] && [ "${{ github.event_name }}" = "push" ]; then set -a; . ./sequel-config.txt; set +a; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then export DRY_RUN=${{ inputs.dry_run }}; fi
+          node src/sequel-ship.js
+        env:
+          SHOPIFY_SHOP: ${{ secrets.SHOPIFY_SHOP }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          SHOPIFY_ACCESS_TOKEN: ${{ secrets.SHOPIFY_ACCESS_TOKEN }}
+          SEQUEL_TOKEN: ${{ secrets.SEQUEL_TOKEN }}
+          SEQUEL_ENDPOINT: ${{ vars.SEQUEL_ENDPOINT }}
+          SEQUEL_STORE_CODE: ${{ vars.SEQUEL_STORE_CODE }}
+          SEQUEL_TRACK_URL: ${{ vars.SEQUEL_TRACK_URL }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sequel-labels-${{ github.run_id }}
+          path: sequel-out/
+          if-no-files-found: ignore
