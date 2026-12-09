@@ -1,3 +1,2 @@
 DRY_RUN=false
-MAKE_TEST_ORDER=true
-TEST_VARIANT=gid://shopify/ProductVariant/43653109416145
+MAKE_TEST_ORDER=false
