@@ -1,0 +1,29 @@
+name: Add variants
+on:
+  push:
+    branches: [add-variants]
+    paths: [run-config.txt]
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          set -a; . ./run-config.txt; set +a
+          node src/${SCRIPT:-add-variants}.js
+        env:
+          SHOPIFY_SHOP: ${{ secrets.SHOPIFY_SHOP }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          SHOPIFY_ACCESS_TOKEN: ${{ secrets.SHOPIFY_ACCESS_TOKEN }}
+          PRODUCT_TAG: ${{ vars.PRODUCT_TAG }}
+          STORE_CURRENCY: ${{ vars.STORE_CURRENCY }}
+          GOLD_PREMIUM_PCT: ${{ vars.GOLD_PREMIUM_PCT }}
+          SILVER_PREMIUM_PCT: ${{ vars.SILVER_PREMIUM_PCT }}
+          GST_PCT: ${{ vars.GST_PCT }}
+          PRICES_INCLUDE_GST: ${{ vars.PRICES_INCLUDE_GST }}
+          ROUND_TO: ${{ vars.ROUND_TO }}
+          GOLD_RATE_24K_PER_10G: ${{ vars.GOLD_RATE_24K_PER_10G }}

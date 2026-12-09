@@ -1,0 +1,2 @@
+DRY_RUN=false
+SCRIPT=attach-images
