@@ -1,3 +1,2 @@
 DRY_RUN=false
-SCRIPT=export-all
-SKIP_FILES=1
+SCRIPT=staged-upload
