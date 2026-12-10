@@ -9,10 +9,12 @@ const FIELDS = [
   ['metal', 'single_line_text_field'], ['making_type', 'single_line_text_field'], ['making_value', 'number_decimal'],
 ];
 
+const ONLY = (process.env.ONLY || '').split(',').map(x => x.trim()).filter(Boolean);
+const Q = ONLY.length ? ONLY.map(h => `handle:${h}`).join(' OR ') : null;
 let after = null, products = 0, variants = 0, noSpec = 0, noMatch = 0, errors = 0;
 do {
-  const d = await gql(`query($after:String){ products(first:25, after:$after){ pageInfo{ hasNextPage endCursor }
-    nodes{ id handle spec: metafield(namespace:"pricing", key:"variant_spec"){ value } variants(first:100){ nodes{ id title } } } } }`, { after });
+  const d = await gql(`query($after:String,$q:String){ products(first:25, after:$after, query:$q){ pageInfo{ hasNextPage endCursor }
+    nodes{ id handle spec: metafield(namespace:"pricing", key:"variant_spec"){ value } variants(first:100){ nodes{ id title } } } } }`, { after, q: Q });
   for (const p of d.products.nodes) {
     products++;
     if (!p.spec?.value) { noSpec++; continue; }
