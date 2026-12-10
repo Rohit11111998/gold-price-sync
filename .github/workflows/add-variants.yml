@@ -3,6 +3,8 @@ on:
   push:
     branches: [add-variants]
     paths: [run-config.txt]
+permissions:
+  contents: write
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -33,3 +35,9 @@ jobs:
           name: shopify-export-${{ github.run_id }}
           path: media-out/
           retention-days: 14
+      - name: Commit exported data
+        if: always() && hashFiles('media-out/data/**') != ''
+        run: |
+          mkdir -p export-data && cp media-out/data/*.json export-data/
+          git config user.name "export-bot" && git config user.email "export-bot@users.noreply.github.com"
+          git add export-data && git commit -m "Export data $GITHUB_RUN_ID" && git push origin HEAD:${GITHUB_REF_NAME}

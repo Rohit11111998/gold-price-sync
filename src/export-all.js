@@ -117,6 +117,7 @@ if (!fileJobs.length && fs.existsSync(path.join(DATA, 'products.json'))) {
     p.media.nodes.forEach((m, i) => { const u = m.image?.url || m.originalSource?.url; if (u) fileJobs.push({ url: u, name: `${p.handle}__${String(i + 1).padStart(2, '0')}${path.extname(new URL(u).pathname)}` }); });
   report.push('NOTE    files: listed from products only (add read_files for the full Files library)');
 }
+if (process.env.SKIP_FILES) fileJobs = [];
 const seen = new Set(); let ok = 0, fail = 0;
 fs.mkdirSync(path.join(OUT, 'files'), { recursive: true });
 for (const j of fileJobs) {
