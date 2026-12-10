@@ -1,43 +1,43 @@
-// Download every file in Settings > Files (images, videos, other files) into media-out/.
+// Download store media into media-out/: products/<handle>/ (every product image & video) and site/ (theme images, videos).
 import fs from 'node:fs';
 import path from 'node:path';
 import { gql, sleep } from './lib.js';
 
 const OUT = 'media-out';
-fs.mkdirSync(OUT, { recursive: true });
-const Q = `query($after:String){ files(first:100, after:$after){ pageInfo{hasNextPage endCursor}
-  nodes{ __typename id
-    ... on MediaImage { image { url } }
-    ... on GenericFile { url }
-    ... on Video { originalSource { url } sources { url height } }
-  } } }`;
+const CDN = 'https://cdn.shopify.com/s/files/1/0681/2683/4897/files/';
+const jobs = []; // [dir, filename, url]
 
-const urls = [];
 let after = null;
 do {
-  const d = await gql(Q, { after });
-  for (const n of d.files.nodes) {
-    const u = n.image?.url || n.url || n.originalSource?.url ||
-      (n.sources || []).sort((a, b) => (b.height || 0) - (a.height || 0))[0]?.url;
-    if (u) urls.push(u);
-  }
-  after = d.files.pageInfo.hasNextPage ? d.files.pageInfo.endCursor : null;
+  const d = await gql(`query($after:String){ products(first:50, after:$after){ pageInfo{hasNextPage endCursor}
+    nodes{ handle media(first:50){ nodes{ __typename
+      ... on MediaImage { image { url } }
+      ... on Video { originalSource { url } }
+      ... on Model3d { originalSource { url } } } } } } }`, { after });
+  for (const p of d.products.nodes) p.media.nodes.forEach((m, i) => {
+    const u = m.image?.url || m.originalSource?.url;
+    if (!u) return;
+    const ext = path.extname(new URL(u).pathname) || '.jpg';
+    jobs.push([`products/${p.handle}`, `${String(i + 1).padStart(2, '0')}${ext}`, u]);
+  });
+  after = d.products.pageInfo.hasNextPage ? d.products.pageInfo.endCursor : null;
 } while (after);
-console.log(`Files found: ${urls.length}`);
 
-const seen = new Set();
+for (const line of fs.readFileSync('media-extra.txt', 'utf8').split('\n').map(s => s.trim()).filter(Boolean)) {
+  const [name, url] = line.split(/\s+/);
+  jobs.push(['site', name, url || CDN + encodeURIComponent(name)]);
+}
+console.log(`Files to download: ${jobs.length}`);
+
 let ok = 0, fail = 0;
-for (const u of urls) {
-  let name = decodeURIComponent(path.basename(new URL(u).pathname)) || 'file';
-  let base = name, i = 1;
-  while (seen.has(name)) { const e = path.extname(base); name = `${path.basename(base, e)}-${i++}${e}`; }
-  seen.add(name);
+for (const [dir, name, url] of jobs) {
   try {
-    const r = await fetch(u);
+    const r = await fetch(url);
     if (!r.ok) throw new Error(r.status);
-    fs.writeFileSync(path.join(OUT, name), Buffer.from(await r.arrayBuffer()));
+    fs.mkdirSync(path.join(OUT, dir), { recursive: true });
+    fs.writeFileSync(path.join(OUT, dir, name), Buffer.from(await r.arrayBuffer()));
     ok++;
-  } catch (e) { fail++; console.log(`  fail ${u}: ${e.message}`); }
-  if ((ok + fail) % 100 === 0) { console.log(`  ${ok + fail}/${urls.length}`); await sleep(50); }
+  } catch (e) { fail++; console.log(`  fail ${dir}/${name}: ${e.message}`); }
+  if ((ok + fail) % 200 === 0) { console.log(`  ${ok + fail}/${jobs.length}`); await sleep(50); }
 }
 console.log(`Done. Downloaded ${ok}, failed ${fail}.`);
