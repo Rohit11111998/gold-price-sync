@@ -1,2 +1,2 @@
 DRY_RUN=false
-SCRIPT=staged-upload
+SCRIPT=head-sizes
