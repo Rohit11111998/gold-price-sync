@@ -16,7 +16,7 @@ const num = (k, d) => { const v = parseFloat(env(k, '')); return Number.isFinite
 const bool = (k, d) => { const v = env(k, ''); return v ? /^(1|true|yes)$/i.test(v) : d; };
 
 export const CFG = {
-  shop: env('SHOPIFY_SHOP'),                       // e.g. my-store.myshopify.com
+  shop: (env('SHOPIFY_SHOP') || '').trim().replace(/^https?:\/\//, '').replace(/\/.*$/, ''),                       // e.g. my-store.myshopify.com
   clientId: env('SHOPIFY_CLIENT_ID'),
   clientSecret: env('SHOPIFY_CLIENT_SECRET'),
   staticToken: env('SHOPIFY_ACCESS_TOKEN'),        // optional: legacy shpat_ token instead of client credentials
@@ -55,7 +55,7 @@ export async function getToken() {
     body: new URLSearchParams({ grant_type: 'client_credentials', client_id: CFG.clientId, client_secret: CFG.clientSecret }),
   });
   const j = await r.json().catch(() => ({}));
-  if (!r.ok || !j.access_token) throw new Error(`Token request failed (${r.status}): ${JSON.stringify(j)}`);
+  if (!r.ok || !j.access_token) throw new Error(`Token request failed (${r.status}): ${JSON.stringify(j)} | shop host length ${CFG.shop.length}, ends with .myshopify.com: ${CFG.shop.endsWith('.myshopify.com')}, client id length ${CFG.clientId.length}`);
   return (token = j.access_token);
 }
 
