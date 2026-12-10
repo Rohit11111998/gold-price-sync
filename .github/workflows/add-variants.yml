@@ -30,6 +30,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always() && hashFiles('media-out/**') != ''
         with:
-          name: shopify-media-${{ github.run_id }}
+          name: shopify-export-${{ github.run_id }}
           path: media-out/
           retention-days: 14

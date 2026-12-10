@@ -1,3 +1,2 @@
 DRY_RUN=false
-SCRIPT=download-media
-# v2
+SCRIPT=export-all
