@@ -1,0 +1,119 @@
+{
+  "PRODUCT": [
+    {
+      "namespace": "pricing",
+      "key": "metal",
+      "name": "Metal",
+      "type": {
+        "name": "single_line_text_field"
+      },
+      "description": "gold or silver"
+    },
+    {
+      "namespace": "pricing",
+      "key": "purity",
+      "name": "Purity",
+      "type": {
+        "name": "single_line_text_field"
+      },
+      "description": "Gold karat or silver fineness"
+    },
+    {
+      "namespace": "pricing",
+      "key": "weight_g",
+      "name": "Metal weight (g)",
+      "type": {
+        "name": "number_decimal"
+      },
+      "description": "Net metal weight in grams (exclude stones)"
+    },
+    {
+      "namespace": "pricing",
+      "key": "making_type",
+      "name": "Making charge type",
+      "type": {
+        "name": "single_line_text_field"
+      },
+      "description": "percent of metal value, per gram, or flat amount"
+    },
+    {
+      "namespace": "pricing",
+      "key": "making_value",
+      "name": "Making charge",
+      "type": {
+        "name": "number_decimal"
+      },
+      "description": "e.g. 12 (= 12%) / 450 (per gram) / 2500 (flat)"
+    },
+    {
+      "namespace": "pricing",
+      "key": "extra_cost",
+      "name": "Stone / extra cost",
+      "type": {
+        "name": "number_decimal"
+      },
+      "description": "Fixed amount added: diamonds, stones, hallmarking"
+    }
+  ],
+  "PRODUCTVARIANT": [
+    {
+      "namespace": "pricing",
+      "key": "metal",
+      "name": "Metal",
+      "type": {
+        "name": "single_line_text_field"
+      },
+      "description": "gold or silver"
+    },
+    {
+      "namespace": "pricing",
+      "key": "purity",
+      "name": "Purity",
+      "type": {
+        "name": "single_line_text_field"
+      },
+      "description": "Gold karat or silver fineness"
+    },
+    {
+      "namespace": "pricing",
+      "key": "weight_g",
+      "name": "Metal weight (g)",
+      "type": {
+        "name": "number_decimal"
+      },
+      "description": "Net metal weight in grams (exclude stones)"
+    },
+    {
+      "namespace": "pricing",
+      "key": "making_type",
+      "name": "Making charge type",
+      "type": {
+        "name": "single_line_text_field"
+      },
+      "description": "percent of metal value, per gram, or flat amount"
+    },
+    {
+      "namespace": "pricing",
+      "key": "making_value",
+      "name": "Making charge",
+      "type": {
+        "name": "number_decimal"
+      },
+      "description": "e.g. 12 (= 12%) / 450 (per gram) / 2500 (flat)"
+    },
+    {
+      "namespace": "pricing",
+      "key": "extra_cost",
+      "name": "Stone / extra cost",
+      "type": {
+        "name": "number_decimal"
+      },
+      "description": "Fixed amount added: diamonds, stones, hallmarking"
+    }
+  ],
+  "COLLECTION": [],
+  "PAGE": [],
+  "SHOP": [],
+  "CUSTOMER": [],
+  "ORDER": []
+}
