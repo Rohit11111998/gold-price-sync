@@ -27,3 +27,9 @@ jobs:
           PRICES_INCLUDE_GST: ${{ vars.PRICES_INCLUDE_GST }}
           ROUND_TO: ${{ vars.ROUND_TO }}
           GOLD_RATE_24K_PER_10G: ${{ vars.GOLD_RATE_24K_PER_10G }}
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('media-out/**') != ''
+        with:
+          name: shopify-media-${{ github.run_id }}
+          path: media-out/
+          retention-days: 14

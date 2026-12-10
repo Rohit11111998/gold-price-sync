@@ -1,3 +1,2 @@
 DRY_RUN=false
-SCRIPT=set-diamond-rates
-# rerun after tagging colour-stone products
+SCRIPT=download-media
