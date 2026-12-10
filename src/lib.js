@@ -23,8 +23,8 @@ export const CFG = {
   apiVersion: env('SHOPIFY_API_VERSION', '2026-07'),
   tag: env('PRODUCT_TAG', 'gold-priced'),          // only products with this tag are repriced
   currency: env('STORE_CURRENCY', 'INR'),
-  goldPremiumPct: num('GOLD_PREMIUM_PCT', 14.32),      // import duty / local premium over international spot
-  silverPremiumPct: num('SILVER_PREMIUM_PCT', 15.85),
+  goldPremiumPct: num('GOLD_PREMIUM_PCT', 14.52),      // import duty / local premium over international spot
+  silverPremiumPct: num('SILVER_PREMIUM_PCT', 15.99),
   manualGold24k10g: num('GOLD_RATE_24K_PER_10G', 0),   // >0 overrides live feed (store currency)
   manualSilverKg: num('SILVER_RATE_PER_KG', 0),
   gstPct: num('GST_PCT', 3),
