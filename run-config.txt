@@ -1,2 +1,2 @@
 DRY_RUN=false
-SCRIPT=attach-images
+SCRIPT=set-diamond-rates

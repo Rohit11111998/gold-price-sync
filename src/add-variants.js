@@ -6,7 +6,7 @@ const LOCATION = 'gid://shopify/Location/74801610961';
 const STOCK = 50;
 const COLORS = [['Rose Gold', 'RG'], ['Yellow Gold', 'YG']];
 const PURITIES = [['14KT', '14K', '14'], ['18KT', '18K', '18'], ['22KT', '22K', '22']];
-const DIAMONDS = [['VVS EF', 'VVS', 100000], ['SI GH', 'SI', 65000], ['Lab VVS EF', 'LAB', 35000]];
+const DIAMONDS = [['VVS EF', 'VVS', 60000], ['SI GH', 'SI', 54000], ['Lab VVS EF', 'LAB', 25000]];
 const DENSITY = { '14K': 13.07, '18K': 15.58, '22K': 17.8 };
 const LIMIT = parseInt(process.env.LIMIT || '0', 10);
 
