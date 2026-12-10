@@ -112,6 +112,12 @@ export async function getRates() {
     const [g, s] = await Promise.all([getJSON('https://api.gold-api.com/price/XAU'), getJSON('https://api.gold-api.com/price/XAG')]);
     xau = +g.price; xag = +s.price; src = 'gold-api.com';
   } catch { /* fall through */ }
+  if (!(xau > 0 && xag > 0)) {
+    try {
+      const [g, s] = await Promise.all([getJSON('https://fapi.binance.com/fapi/v1/ticker/price?symbol=XAUUSDT'), getJSON('https://fapi.binance.com/fapi/v1/ticker/price?symbol=XAGUSDT')]);
+      if (+g.price > 0 && +s.price > 0) { xau = +g.price; xag = +s.price; src = 'binance'; }
+    } catch { /* fall through */ }
+  }
   try {
     const f = await getJSON('https://open.er-api.com/v6/latest/USD');
     fx = cur === 'USD' ? 1 : f.rates[cur];
