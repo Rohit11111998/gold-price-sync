@@ -1,2 +1,1 @@
-DRY_RUN=false
-SCRIPT=staged-upload
+SCRIPT=set-variant-specs
