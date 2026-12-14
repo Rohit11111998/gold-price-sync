@@ -1,2 +1,2 @@
-DRY_RUN=false
+DRY_RUN=true
 MAKE_TEST_ORDER=false
