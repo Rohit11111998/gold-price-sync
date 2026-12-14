@@ -1,2 +1,1 @@
-SCRIPT=set-variant-specs
-ONLY=everbloom,heritage-brilliance,office-edit,square-radiance,modern-brilliance
+SCRIPT=tag-styles
