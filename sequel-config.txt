@@ -1,4 +1,2 @@
-DRY_RUN=false
-MAKE_TEST_ORDER=true
-TEST_HANDLE=flutterby-diamond-studs
-# run 1797220891
+DRY_RUN=true
+MAKE_TEST_ORDER=false
