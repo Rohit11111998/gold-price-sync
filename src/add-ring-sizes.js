@@ -1,7 +1,6 @@
 // Adds a "Size" option to finger rings and sets each size's weight and price.
 // Client rule: up to size 14 the weight is the listed weight; above 14 add 0.1 g per size.
 // Env: SIZES (default 8..20), BASE_SIZE (14), STEP_G (0.1), ONLY=handle1,handle2 (test), STOCK (50), DRY_RUN.
-import crypto from 'node:crypto';
 import { CFG, gql, sleep, getRates, calcPrice } from './lib.js';
 
 const SIZES = (process.env.SIZES || '8,9,10,11,12,13,14,15,16,17,18,19,20').split(',').map(s => s.trim());
@@ -13,7 +12,6 @@ const FIELDS = [['weight_g', 'number_decimal'], ['gross_weight_g', 'number_decim
 const r3 = n => Math.round(n * 1000) / 1000;
 
 const rates = await getRates();
-const loc = (await gql(`{ locations(first:1){ nodes{ id } } }`)).locations.nodes[0].id;
 const Q = ONLY.length ? ONLY.map(h => `handle:${h}`).join(' OR ') : `product_type:'Finger Rings' OR product_type:Ring`;
 
 const VQ = `variants(first:250){ nodes{ id title sku inventoryQuantity selectedOptions{ name value } inventoryItem{ id } } }`;
@@ -60,21 +58,16 @@ for (const p of list) {
       const u = { id: v.id, metafields: mfs, inventoryItem: { tracked: true, sku: baseSku ? `${baseSku}-S${size}` : undefined, measurement: gw > 0 ? { weight: { value: gw, unit: 'GRAMS' } } : undefined } };
       if (calc) u.price = calc.price.toFixed(2);
       updates.push(u);
-      if (!(v.inventoryQuantity > 0)) stock.push({ inventoryItemId: v.inventoryItem.id, locationId: loc, quantity: STOCK, changeFromQuantity: null });
+      if (!(v.inventoryQuantity > 0)) { u.inventoryPolicy = 'CONTINUE'; stock.push(v.id); } // made to order: new sizes stay purchasable
     }
     for (let i = 0; i < updates.length; i += 100) {
       const r = await gql(`mutation($id:ID!,$v:[ProductVariantsBulkInput!]!){ productVariantsBulkUpdate(productId:$id, variants:$v){ userErrors{ field message } } }`, { id: p.id, v: updates.slice(i, i + 100) });
       if (r.productVariantsBulkUpdate.userErrors.length) throw new Error(JSON.stringify(r.productVariantsBulkUpdate.userErrors).slice(0, 400));
     }
-    for (let i = 0; i < stock.length; i += 100) {
-      const r = await gql(`mutation($in:InventorySetQuantitiesInput!,$k:String!){ inventorySetQuantities(input:$in) @idempotent(key:$k) { userErrors{ field message } } }`,
-        { in: { name: 'available', reason: 'correction', quantities: stock.slice(i, i + 100) }, k: crypto.randomUUID() });
-      if (r.inventorySetQuantities.userErrors.length) throw new Error(JSON.stringify(r.inventorySetQuantities.userErrors).slice(0, 400));
-    }
     const m = await gql(`mutation($m:[MetafieldsSetInput!]!){ metafieldsSet(metafields:$m){ userErrors{ field message } } }`,
       { m: [{ ownerId: p.id, namespace: 'pricing', key: 'variant_spec', type: 'multi_line_text_field', value: lines.join('|') }] });
     if (m.metafieldsSet.userErrors.length) throw new Error(JSON.stringify(m.metafieldsSet.userErrors));
-    console.log(`${p.handle}: ${vars.length} variants (${updates.length} priced, ${stock.length} stocked)`);
+    console.log(`${p.handle}: ${vars.length} variants (${updates.length} priced, ${stock.length} set to sell when out of stock)`);
     done++;
   } catch (e) { errors++; console.log(`${p.handle}: ERROR ${e.message}`); }
   await sleep(300);

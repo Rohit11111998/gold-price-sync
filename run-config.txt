@@ -1,2 +1,3 @@
 SCRIPT=add-ring-sizes
 ONLY=solitaire-radiance
+# retry
