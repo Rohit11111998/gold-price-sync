@@ -138,6 +138,14 @@ async function main() {
   if (!DRY && !S.token) { console.log('SEQUEL_TOKEN not set'); process.exit(1); }
 
   if (process.env.MAKE_TEST_ORDER === 'true') {
+    if (!process.env.TEST_VARIANT) {
+      const h = process.env.TEST_HANDLE || 'flutterby-diamond-studs';
+      const pv = await gql(`query($q:String!){ products(first:1, query:$q){ nodes{ variants(first:1){ nodes{ id price } } } } }`, { q: `handle:${h}` });
+      const v = pv.products.nodes[0]?.variants.nodes[0];
+      if (!v) { console.log('Test product not found:', h); process.exit(1); }
+      process.env.TEST_VARIANT = v.id; process.env.TEST_AMOUNT = process.env.TEST_AMOUNT || String(v.price);
+      console.log('Test variant:', v.id, 'price', v.price);
+    }
     const d = await gql(`mutation($o: OrderCreateOrderInput!) { orderCreate(order: $o, options:{inventoryBehaviour: BYPASS, sendReceipt:false}) { order { id name } userErrors { field message } } }`, { o: {
       test: true, currency: 'INR', financialStatus: 'PAID', tags: [S.shipTag, 'sequel-test'], note: 'TEST ORDER – Sequel integration test',
       email: process.env.TEST_EMAIL || undefined,
