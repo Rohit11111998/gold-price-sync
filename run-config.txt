@@ -1,1 +1,1 @@
-SCRIPT=tag-styles
+SCRIPT=reorder-media
