@@ -32,8 +32,8 @@ jobs:
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           SHOPIFY_ACCESS_TOKEN: ${{ secrets.SHOPIFY_ACCESS_TOKEN }}
           SEQUEL_TOKEN: ${{ secrets.SEQUEL_TOKEN }}
-          SEQUEL_ENDPOINT: ${{ vars.SEQUEL_ENDPOINT }}
-          SEQUEL_STORE_CODE: ${{ vars.SEQUEL_STORE_CODE }}
+          SEQUEL_ENDPOINT: ${{ secrets.SEQUEL_ENDPOINT || vars.SEQUEL_ENDPOINT }}
+          SEQUEL_STORE_CODE: ${{ secrets.SEQUEL_STORE_CODE || vars.SEQUEL_STORE_CODE }}
           SEQUEL_TRACK_URL: ${{ vars.SEQUEL_TRACK_URL }}
       - uses: actions/upload-artifact@v4
         if: always()
