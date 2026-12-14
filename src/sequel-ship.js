@@ -136,6 +136,7 @@ async function main() {
   console.log('App scopes:', have.join(', '));
   if (missing.length) { console.log('MISSING SCOPES:', missing.join(', ')); if (!DRY) process.exit(1); }
   if (!DRY && !S.token) { console.log('SEQUEL_TOKEN not set'); process.exit(1); }
+  if (S.token) { const pin = process.env.CHECK_PIN || '500034'; console.log(`Key check – serviceability ${pin}:`, JSON.stringify(await serviceable(pin)).replaceAll(S.token, '***').slice(0, 400)); }
 
   if (process.env.MAKE_TEST_ORDER === 'true') {
     if (!process.env.TEST_VARIANT) {
