@@ -89,9 +89,19 @@ export async function* iterateProducts(onlyTagged = true) {
       products(first: 40, after: $after, query: $q) {
         pageInfo { hasNextPage endCursor }
         nodes { id handle title tags ${MF}
-          variants(first: 100) { nodes { id sku title price compareAtPrice ${MF} } } }
+          variants(first: 100) { pageInfo { hasNextPage endCursor } nodes { id sku title price compareAtPrice ${MF} } } }
       }}`, { after, q });
-    for (const p of d.products.nodes) yield p;
+    for (const p of d.products.nodes) {
+      // products with more than 100 variants (e.g. rings with sizes): fetch the rest
+      let vAfter = p.variants.pageInfo?.hasNextPage ? p.variants.pageInfo.endCursor : null;
+      while (vAfter) {
+        const e = await gql(`query($id:ID!,$after:String){ product(id:$id){ variants(first: 100, after: $after) {
+          pageInfo { hasNextPage endCursor } nodes { id sku title price compareAtPrice ${MF} } } } }`, { id: p.id, after: vAfter });
+        p.variants.nodes.push(...e.product.variants.nodes);
+        vAfter = e.product.variants.pageInfo.hasNextPage ? e.product.variants.pageInfo.endCursor : null;
+      }
+      yield p;
+    }
     after = d.products.pageInfo.hasNextPage ? d.products.pageInfo.endCursor : null;
   } while (after);
 }
