@@ -1,1 +1,2 @@
-SCRIPT=reorder-media
+SCRIPT=add-ring-sizes
+ONLY=solitaire-radiance
