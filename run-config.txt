@@ -1,3 +1,4 @@
-SCRIPT=ring-zip-list
+SCRIPT=ring-zip-attach
 DRIVE_ID=1jEGB-6Q6FNDffcn7fpuQwkUxpRJ1x2E_
-# r2
+COLLECTION_ID=gid://shopify/Collection/331300896822
+DRY_RUN=true
