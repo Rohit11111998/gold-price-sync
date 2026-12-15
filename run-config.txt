@@ -1,1 +1,2 @@
-SCRIPT=contact-sheet
+SCRIPT=reorder-media
+MEDIA_MAP=data-media-front-2.json
