@@ -1,5 +1,5 @@
 {
- "dryRun": true,
+ "dryRun": false,
  "added": 100,
  "errors": 0,
  "unmatched": [],
