@@ -1,4 +1,1 @@
-SCRIPT=ring-zip-attach
-DRIVE_ID=14UvkrgGA9Et-X7u52LMGeyMdF59tlyHc
-PRODUCT_QUERY=product_type:Earrings
-DRY_RUN=false
+SCRIPT=contact-sheet
