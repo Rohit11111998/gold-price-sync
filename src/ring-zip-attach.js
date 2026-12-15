@@ -21,9 +21,11 @@ const mime = e => ({ png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', we
 
 const used = new Set(); const report = []; let after = null, added = 0, errors = 0;
 do {
-  const d = await gql(`query($id:ID!,$a:String){ collection(id:$id){ products(first:50, after:$a){ pageInfo{hasNextPage endCursor}
-    nodes{ id title handle variants(first:1){ nodes{ sku } } media(first:50){ nodes{ preview{ image{ url } } } } } } } }`, { id: COLL, a: after });
-  const pg = d.collection.products;
+  const PQ = process.env.PRODUCT_QUERY;
+  const sel = `pageInfo{hasNextPage endCursor} nodes{ id title handle variants(first:1){ nodes{ sku } } media(first:50){ nodes{ preview{ image{ url } } } } }`;
+  const d = PQ ? await gql(`query($q:String,$a:String){ products(first:50, after:$a, query:$q){ ${sel} } }`, { q: PQ, a: after })
+               : await gql(`query($id:ID!,$a:String){ collection(id:$id){ products(first:50, after:$a){ ${sel} } } }`, { id: COLL, a: after });
+  const pg = PQ ? d.products : d.collection.products;
   for (const p of pg.nodes) {
     const sku = baseSku(p.variants.nodes[0]?.sku);
     const have = new Set(p.media.nodes.map(m => m.preview?.image?.url).filter(Boolean).map(stem));
@@ -52,5 +54,5 @@ do {
 } while (after);
 const unmatched = [...byStem.keys()].filter(k => !used.has(k));
 fs.mkdirSync('media-out/data', { recursive: true });
-fs.writeFileSync('media-out/data/ring-attach-report.json', JSON.stringify({ dryRun: CFG.dryRun, added, errors, unmatched, report }, null, 1));
+fs.writeFileSync('media-out/data/zip-attach-report.json', JSON.stringify({ dryRun: CFG.dryRun, added, errors, unmatched, sample: files.slice(0, 20), report }, null, 1));
 console.log(`${CFG.dryRun ? 'would add' : 'added'} ${added} | errors ${errors} | unmatched zip SKUs ${unmatched.length}`);
