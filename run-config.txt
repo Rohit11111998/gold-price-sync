@@ -1,2 +1,2 @@
 SCRIPT=set-vendor
-VENDOR=Vajra Varahi
+VENDOR="Vajra Varahi"
