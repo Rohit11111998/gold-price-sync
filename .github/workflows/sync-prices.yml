@@ -2,7 +2,7 @@ name: Sync gold prices
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # every 30 minutes (GitHub may delay runs by a few minutes)
+    - cron: "*/15 * * * *"   # every 15 minutes (GitHub may delay runs by a few minutes)
   workflow_dispatch:
     inputs:
       dry_run:
@@ -38,7 +38,7 @@ jobs:
           GST_PCT: ${{ vars.GST_PCT }}
           PRICES_INCLUDE_GST: ${{ vars.PRICES_INCLUDE_GST }}
           ROUND_TO: ${{ vars.ROUND_TO }}
-          MIN_CHANGE_PCT: ${{ vars.MIN_CHANGE_PCT }}
+          MIN_CHANGE_PCT: "0"   # apply every rounded (Rs 10) price change
           MAX_CHANGE_PCT: ${{ inputs.first_run && '100000' || vars.MAX_CHANGE_PCT }}
           CLEAR_COMPARE_AT: ${{ vars.CLEAR_COMPARE_AT }}
           GOLD_RATE_24K_PER_10G: ${{ vars.GOLD_RATE_24K_PER_10G }}
