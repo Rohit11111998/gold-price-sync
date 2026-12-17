@@ -1,1 +1,3 @@
-SCRIPT=sell-oos
+SCRIPT=set-making
+MAKING_PCT=30
+DRY_RUN=true
