@@ -1,66 +1,42 @@
 {
- "dryRun": false,
- "added": 354,
+ "dryRun": true,
+ "added": 138,
  "errors": 0,
  "unmatched": [],
  "sample": [
-  "rz/renamed earrings/643/VV-ER-18-VVS-061-A-4.PNG",
-  "rz/renamed earrings/643/VV-ER-18-VVS-061-A-5.PNG",
-  "rz/renamed earrings/643/VV-ER-18-VVS-061-A-2.PNG",
-  "rz/renamed earrings/643/VV-ER-18-VVS-061-A-3.PNG",
-  "rz/renamed earrings/643/VV-ER-18-VVS-061-A-6.HEIC",
-  "rz/renamed earrings/643/VV-ER-18-VVS-061-A-1.PNG",
-  "rz/renamed earrings/660/VV-ER-18-VVS-039-A-4.PNG",
-  "rz/renamed earrings/660/VV-ER-18-VVS-039-A-1.PNG",
-  "rz/renamed earrings/660/VV-ER-18-VVS-039-A-5.PNG",
-  "rz/renamed earrings/660/VV-ER-18-VVS-039-A-2.PNG",
-  "rz/renamed earrings/660/VV-ER-18-VVS-039-A-6.HEIC",
-  "rz/renamed earrings/660/VV-ER-18-VVS-039-A-3.PNG",
-  "rz/renamed earrings/539/VV-ER-18-VVS-005-A-3.PNG",
-  "rz/renamed earrings/539/VV-ER-18-VVS-005-A-2.PNG",
-  "rz/renamed earrings/539/VV-ER-18-VVS-005-A-5.PNG",
-  "rz/renamed earrings/539/VV-ER-18-VVS-005-A-6.HEIC",
-  "rz/renamed earrings/539/VV-ER-18-VVS-005-A-4.PNG",
-  "rz/renamed earrings/539/VV-ER-18-VVS-005-A-1.PNG",
-  "rz/renamed earrings/585/VV-ER-18-VVS-120-A-6.HEIC",
-  "rz/renamed earrings/585/VV-ER-18-VVS-120-A-5.PNG"
+  "rz/renamed bracelet images/109/VV-BR-18-VVS-023-A-3.PNG",
+  "rz/renamed bracelet images/109/VV-BR-18-VVS-023-A-6.HEIC",
+  "rz/renamed bracelet images/109/VV-BR-18-VVS-023-A-5.PNG",
+  "rz/renamed bracelet images/109/VV-BR-18-VVS-023-A-2.PNG",
+  "rz/renamed bracelet images/109/VV-BR-18-VVS-023-A-4.PNG",
+  "rz/renamed bracelet images/109/VV-BR-18-VVS-023-A-1.PNG",
+  "rz/renamed bracelet images/995/VV-BR-18-VVS-012-A-4.PNG",
+  "rz/renamed bracelet images/995/VV-BR-18-VVS-012-A-3.PNG",
+  "rz/renamed bracelet images/995/VV-BR-18-VVS-012-A-2.PNG",
+  "rz/renamed bracelet images/995/VV-BR-18-VVS-012-A-1.PNG",
+  "rz/renamed bracelet images/995/VV-BR-18-VVS-012-A-5.PNG",
+  "rz/renamed bracelet images/995/VV-BR-18-VVS-012-A-6.heic",
+  "rz/renamed bracelet images/014/VV-BR-18-VVS-003-A-3.PNG",
+  "rz/renamed bracelet images/014/VV-BR-18-VVS-003-A-5.PNG",
+  "rz/renamed bracelet images/014/VV-BR-18-VVS-003-A-1.PNG",
+  "rz/renamed bracelet images/014/VV-BR-18-VVS-003-A-4.PNG",
+  "rz/renamed bracelet images/014/VV-BR-18-VVS-003-A-2.PNG",
+  "rz/renamed bracelet images/014/VV-BR-18-VVS-003-A-6.heic",
+  "rz/renamed bracelet images/026/VV-BR-18-VVS-008-A-1.PNG",
+  "rz/renamed bracelet images/026/VV-BR-18-VVS-008-A-4.PNG"
  ],
  "report": [
   {
-   "title": "Peacock Gold Jhumka Earrings",
-   "sku": "GJE-22K-SMAL-YELL",
-   "base": null,
-   "had": 1,
-   "zip": 0,
-   "add": 0
-  },
-  {
-   "title": "Round Diamond Stud Earrings",
-   "sku": "DSE-025C-18K-YELL",
-   "base": null,
-   "had": 1,
-   "zip": 0,
-   "add": 0
-  },
-  {
-   "title": "Oxidised Silver Jhumka",
-   "sku": "SOJ-SMAL-OXID-PLAI",
-   "base": null,
-   "had": 1,
-   "zip": 0,
-   "add": 0
-  },
-  {
    "title": "Ribbon Diamond Studs",
-   "sku": "VV-ER-18-VVS-001-A-RG",
+   "sku": "VV-ER-14-LAB-001-A-RG",
    "base": "VV-ER-18-VVS-001-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Petite Celeste diamond studs",
-   "sku": "VV-ER-18-VVS-002-A-RG",
+   "sku": "VV-ER-14-LAB-002-A-RG",
    "base": "VV-ER-18-VVS-002-A",
    "had": 0,
    "zip": 0,
@@ -68,7 +44,7 @@
   },
   {
    "title": "Flora Halo Diamond Studs",
-   "sku": "VV-ER-18-VVS-003-A-RG",
+   "sku": "VV-ER-14-LAB-003-A-RG",
    "base": "VV-ER-18-VVS-003-A",
    "had": 0,
    "zip": 0,
@@ -76,7 +52,7 @@
   },
   {
    "title": "Blossom Aura diamond studs",
-   "sku": "VV-ER-18-VVS-004-A-RG",
+   "sku": "VV-ER-14-LAB-004-A-RG",
    "base": "VV-ER-18-VVS-004-A",
    "had": 0,
    "zip": 0,
@@ -84,15 +60,15 @@
   },
   {
    "title": "Tripod diamond studs",
-   "sku": "VV-ER-18-VVS-005-A-RG",
+   "sku": "VV-ER-14-LAB-005-A-RG",
    "base": "VV-ER-18-VVS-005-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Geometric Luxe diamond studs",
-   "sku": "VV-ER-18-VVS-006-A-RG",
+   "sku": "VV-ER-14-LAB-006-A-RG",
    "base": "VV-ER-18-VVS-006-A",
    "had": 0,
    "zip": 0,
@@ -100,7 +76,7 @@
   },
   {
    "title": "sunshine aura diamond studs",
-   "sku": "VV-ER-18-VVS-007-A-RG",
+   "sku": "VV-ER-14-LAB-007-A-RG",
    "base": "VV-ER-18-VVS-007-A",
    "had": 0,
    "zip": 0,
@@ -108,7 +84,7 @@
   },
   {
    "title": "Emerald grace diamond drops",
-   "sku": "VV-ER-18-VVS-008-A-RG",
+   "sku": "VV-ER-14-LAB-008-A-RG",
    "base": "VV-ER-18-VVS-008-A",
    "had": 0,
    "zip": 0,
@@ -116,7 +92,7 @@
   },
   {
    "title": "Twinkle cluster Diamond Studs",
-   "sku": "VV-ER-18-VVS-009-A-RG",
+   "sku": "VV-ER-14-LAB-009-A-RG",
    "base": "VV-ER-18-VVS-009-A",
    "had": 0,
    "zip": 0,
@@ -124,7 +100,7 @@
   },
   {
    "title": "Twinkle star Diamond Studs",
-   "sku": "VV-ER-18-VVS-010-A-RG",
+   "sku": "VV-ER-14-LAB-010-A-RG",
    "base": "VV-ER-18-VVS-010-A",
    "had": 0,
    "zip": 0,
@@ -132,47 +108,47 @@
   },
   {
    "title": "Hexa crown Diamond Studs",
-   "sku": "VV-ER-18-VVS-011-A-RG",
+   "sku": "VV-ER-14-LAB-011-A-RG",
    "base": "VV-ER-18-VVS-011-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Royal Hexagon Diamond Studs",
-   "sku": "VV-ER-18-VVS-012-A-RG",
+   "sku": "VV-ER-14-LAB-012-A-RG",
    "base": "VV-ER-18-VVS-012-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Square symphomy cluster Diamond Studs",
-   "sku": "VV-ER-18-VVS-013-A-RG",
+   "sku": "VV-ER-14-LAB-013-A-RG",
    "base": "VV-ER-18-VVS-013-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Flower Radiance Diamond Studs",
-   "sku": "VV-ER-18-VVS-014-A-RG",
+   "sku": "VV-ER-14-LAB-014-A-RG",
    "base": "VV-ER-18-VVS-014-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Twilight duo Diamond Studs",
-   "sku": "VV-ER-18-VVS-015-A-RG",
+   "sku": "VV-ER-14-LAB-015-A-RG",
    "base": "VV-ER-18-VVS-015-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Halo heart Diamond Studs",
-   "sku": "VV-ER-18-VVS-016-A-RG",
+   "sku": "VV-ER-14-LAB-016-A-RG",
    "base": "VV-ER-18-VVS-016-A",
    "had": 0,
    "zip": 0,
@@ -180,31 +156,31 @@
   },
   {
    "title": "Diya Diamond Studs",
-   "sku": "VV-ER-18-VVS-017-A-RG",
+   "sku": "VV-ER-14-LAB-017-A-RG",
    "base": "VV-ER-18-VVS-017-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Hangings in halo Diamond Studs",
-   "sku": "VV-ER-18-VVS-018-A-RG",
+   "sku": "VV-ER-14-LAB-018-A-RG",
    "base": "VV-ER-18-VVS-018-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Criss cross Diamond Studs",
-   "sku": "VV-ER-18-VVS-019-A-RG",
+   "sku": "VV-ER-14-LAB-019-A-RG",
    "base": "VV-ER-18-VVS-019-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Spiral diamond drops",
-   "sku": "VV-ER-18-VVS-020-A-RG",
+   "sku": "VV-ER-14-LAB-020-A-RG",
    "base": "VV-ER-18-VVS-020-A",
    "had": 0,
    "zip": 0,
@@ -212,47 +188,47 @@
   },
   {
    "title": "Blossom dewdrop Diamond Studs",
-   "sku": "VV-ER-18-VVS-021-A-RG",
+   "sku": "VV-ER-14-LAB-021-A-RG",
    "base": "VV-ER-18-VVS-021-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Halo dewdrop Diamond Studs",
-   "sku": "VV-ER-18-VVS-022-A-RG",
+   "sku": "VV-ER-14-LAB-022-A-RG",
    "base": "VV-ER-18-VVS-022-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Etheral drop Diamond Studs",
-   "sku": "VV-ER-18-VVS-023-A-RG",
+   "sku": "VV-ER-14-LAB-023-A-RG",
    "base": "VV-ER-18-VVS-023-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Cluster grid Diamond Studs",
-   "sku": "VV-ER-18-VVS-024-A-RG",
+   "sku": "VV-ER-14-LAB-024-A-RG",
    "base": "VV-ER-18-VVS-024-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Bloom belle Diamond Studs",
-   "sku": "VV-ER-18-VVS-025-A-RG",
+   "sku": "VV-ER-14-LAB-025-A-RG",
    "base": "VV-ER-18-VVS-025-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Hexa halo Diamond Studs",
-   "sku": "VV-ER-18-VVS-026-A-RG",
+   "sku": "VV-ER-14-LAB-026-A-RG",
    "base": "VV-ER-18-VVS-026-A",
    "had": 0,
    "zip": 0,
@@ -260,135 +236,135 @@
   },
   {
    "title": "Oval frame Diamond Studs",
-   "sku": "VV-ER-18-VVS-027-A-RG",
+   "sku": "VV-ER-14-LAB-027-A-RG",
    "base": "VV-ER-18-VVS-027-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Dreamy daisy Diamond Studs",
-   "sku": "VV-ER-18-VVS-028-A-RG",
+   "sku": "VV-ER-14-LAB-028-A-RG",
    "base": "VV-ER-18-VVS-028-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "cresent leaf Diamond Studs",
-   "sku": "VV-ER-18-VVS-029-A-RG",
+   "sku": "VV-ER-14-LAB-029-A-RG",
    "base": "VV-ER-18-VVS-029-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "teardrop crown Diamond Studs",
-   "sku": "VV-ER-18-VVS-030-A-RG",
+   "sku": "VV-ER-14-LAB-030-A-RG",
    "base": "VV-ER-18-VVS-030-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Blossom orbit Diamond Studs",
-   "sku": "VV-ER-18-VVS-031-A-RG",
+   "sku": "VV-ER-14-LAB-031-A-RG",
    "base": "VV-ER-18-VVS-031-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Rectangular frame Diamond Studs",
-   "sku": "VV-ER-18-VVS-032-A-RG",
+   "sku": "VV-ER-14-LAB-032-A-RG",
    "base": "VV-ER-18-VVS-032-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Half bloom Diamond Studs",
-   "sku": "VV-ER-18-VVS-033-A-RG",
+   "sku": "VV-ER-14-LAB-033-A-RG",
    "base": "VV-ER-18-VVS-033-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Infinity hexagon Diamond Studs",
-   "sku": "VV-ER-18-VVS-034-A-RG",
+   "sku": "VV-ER-14-LAB-034-A-RG",
    "base": "VV-ER-18-VVS-034-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Dual bar  Diamond Studs",
-   "sku": "VV-ER-18-VVS-035-A-RG",
+   "sku": "VV-ER-14-LAB-035-A-RG",
    "base": "VV-ER-18-VVS-035-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Petal Whisper Diamond Studs",
-   "sku": "VV-ER-18-VVS-036-A-RG",
+   "sku": "VV-ER-14-LAB-036-A-RG",
    "base": "VV-ER-18-VVS-036-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Abstract Diamond Studs",
-   "sku": "VV-ER-18-VVS-037-A-RG",
+   "sku": "VV-ER-14-LAB-037-A-RG",
    "base": "VV-ER-18-VVS-037-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Flutterby Diamond Studs",
-   "sku": "VV-ER-18-VVS-038-A-RG",
+   "sku": "VV-ER-14-LAB-038-A-RG",
    "base": "VV-ER-18-VVS-038-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Bloom basket Diamond Studs",
-   "sku": "VV-ER-18-VVS-039-A-RG",
+   "sku": "VV-ER-14-LAB-039-A-RG",
    "base": "VV-ER-18-VVS-039-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "half and half Diamond Studs",
-   "sku": "VV-ER-18-VVS-040-A-RG",
+   "sku": "VV-ER-14-LAB-040-A-RG",
    "base": "VV-ER-18-VVS-040-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Aurora bloom Diamond Studs",
-   "sku": "VV-ER-18-VVS-041-A-RG",
+   "sku": "VV-ER-14-LAB-041-A-RG",
    "base": "VV-ER-18-VVS-041-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Nova orbit Diamond Studs",
-   "sku": "VV-ER-18-VVS-042-A-RG",
+   "sku": "VV-ER-14-LAB-042-A-RG",
    "base": "VV-ER-18-VVS-042-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Oval orbit Diamond Studs",
-   "sku": "VV-ER-18-VVS-043-A-RG",
+   "sku": "VV-ER-14-LAB-043-A-RG",
    "base": "VV-ER-18-VVS-043-A",
    "had": 0,
    "zip": 0,
@@ -396,7 +372,7 @@
   },
   {
    "title": "Blossom Belle Diamond Studs",
-   "sku": "VV-ER-18-VVS-044-A-RG",
+   "sku": "VV-ER-14-LAB-044-A-RG",
    "base": "VV-ER-18-VVS-044-A",
    "had": 0,
    "zip": 0,
@@ -404,7 +380,7 @@
   },
   {
    "title": "Petite Fleur Diamond Studs",
-   "sku": "VV-ER-18-VVS-045-A-RG",
+   "sku": "VV-ER-14-LAB-045-A-RG",
    "base": "VV-ER-18-VVS-045-A",
    "had": 0,
    "zip": 0,
@@ -412,7 +388,7 @@
   },
   {
    "title": "ruby halo Diamond Studs",
-   "sku": "VV-ER-18-VVS-046-A-RG",
+   "sku": "VV-ER-14-LAB-046-A-RG",
    "base": "VV-ER-18-VVS-046-A",
    "had": 0,
    "zip": 0,
@@ -420,31 +396,31 @@
   },
   {
    "title": "square mat Diamond Studs",
-   "sku": "VV-ER-18-VVS-047-A-RG",
+   "sku": "VV-ER-14-LAB-047-A-RG",
    "base": "VV-ER-18-VVS-047-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Stardust cluster Diamond Studs",
-   "sku": "VV-ER-18-VVS-048-A-RG",
+   "sku": "VV-ER-14-LAB-048-A-RG",
    "base": "VV-ER-18-VVS-048-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "tulip bud Diamond Studs",
-   "sku": "VV-ER-18-VVS-049-A-RG",
+   "sku": "VV-ER-14-LAB-049-A-RG",
    "base": "VV-ER-18-VVS-049-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "dewdrop diamond drops",
-   "sku": "VV-ER-18-VVS-050-A-RG",
+   "sku": "VV-ER-14-LAB-050-A-RG",
    "base": "VV-ER-18-VVS-050-A",
    "had": 0,
    "zip": 0,
@@ -452,7 +428,7 @@
   },
   {
    "title": "directional Diamond Studs",
-   "sku": "VV-ER-18-VVS-051-A-RG",
+   "sku": "VV-ER-14-LAB-051-A-RG",
    "base": "VV-ER-18-VVS-051-A",
    "had": 0,
    "zip": 0,
@@ -460,7 +436,7 @@
   },
   {
    "title": "Flora infinity Diamond Studs",
-   "sku": "VV-ER-18-VVS-052-A-RG",
+   "sku": "VV-ER-14-LAB-052-A-RG",
    "base": "VV-ER-18-VVS-052-A",
    "had": 0,
    "zip": 0,
@@ -468,7 +444,7 @@
   },
   {
    "title": "Floral orbit Diamond Studs",
-   "sku": "VV-ER-18-VVS-053-A-RG",
+   "sku": "VV-ER-14-LAB-053-A-RG",
    "base": "VV-ER-18-VVS-053-A",
    "had": 0,
    "zip": 0,
@@ -476,7 +452,7 @@
   },
   {
    "title": "Artisty Diamond Studs",
-   "sku": "VV-ER-18-VVS-054-A-RG",
+   "sku": "VV-ER-14-LAB-054-A-RG",
    "base": "VV-ER-18-VVS-054-A",
    "had": 0,
    "zip": 0,
@@ -484,63 +460,63 @@
   },
   {
    "title": "Pear Diamond Studs",
-   "sku": "VV-ER-18-VVS-055-A-RG",
+   "sku": "VV-ER-14-LAB-055-A-RG",
    "base": "VV-ER-18-VVS-055-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Dual fan Diamond Studs",
-   "sku": "VV-ER-18-VVS-056-A-RG",
+   "sku": "VV-ER-14-LAB-056-A-RG",
    "base": "VV-ER-18-VVS-056-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Infinity overlap Diamond Studs",
-   "sku": "VV-ER-18-VVS-057-A-RG",
+   "sku": "VV-ER-14-LAB-057-A-RG",
    "base": "VV-ER-18-VVS-057-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Daisy dream  Diamond Studs",
-   "sku": "VV-ER-18-VVS-058-A-RG",
+   "sku": "VV-ER-14-LAB-058-A-RG",
    "base": "VV-ER-18-VVS-058-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Nautica Diamond Studs",
-   "sku": "VV-ER-18-VVS-059-A-RG",
+   "sku": "VV-ER-14-LAB-059-A-RG",
    "base": "VV-ER-18-VVS-059-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Floral cascade Diamond Studs",
-   "sku": "VV-ER-18-VVS-060-A-RG",
+   "sku": "VV-ER-14-LAB-060-A-RG",
    "base": "VV-ER-18-VVS-060-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Geo halo Diamond Studs",
-   "sku": "VV-ER-18-VVS-061-A-RG",
+   "sku": "VV-ER-14-LAB-061-A-RG",
    "base": "VV-ER-18-VVS-061-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Flora Cluster  Diamond Studs",
-   "sku": "VV-ER-18-VVS-062-A-RG",
+   "sku": "VV-ER-14-LAB-062-A-RG",
    "base": "VV-ER-18-VVS-062-A",
    "had": 0,
    "zip": 0,
@@ -548,23 +524,23 @@
   },
   {
    "title": "Oval geometry Diamond Studs",
-   "sku": "VV-ER-18-VVS-063-A-RG",
+   "sku": "VV-ER-14-LAB-063-A-RG",
    "base": "VV-ER-18-VVS-063-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Dolphin Halo Diamond Studs",
-   "sku": "VV-ER-18-VVS-064-A-RG",
+   "sku": "VV-ER-14-LAB-064-A-RG",
    "base": "VV-ER-18-VVS-064-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Atom aura Diamond Studs",
-   "sku": "VV-ER-18-VVS-065-A-RG",
+   "sku": "VV-ER-14-LAB-065-A-RG",
    "base": "VV-ER-18-VVS-065-A",
    "had": 0,
    "zip": 0,
@@ -572,7 +548,7 @@
   },
   {
    "title": "Trinity triangle Diamond Studs",
-   "sku": "VV-ER-18-VVS-066-A-RG",
+   "sku": "VV-ER-14-LAB-066-A-RG",
    "base": "VV-ER-18-VVS-066-A",
    "had": 0,
    "zip": 0,
@@ -580,39 +556,39 @@
   },
   {
    "title": "Dewfall Diamond Studs",
-   "sku": "VV-ER-18-VVS-067-A-RG",
+   "sku": "VV-ER-14-LAB-067-A-RG",
    "base": "VV-ER-18-VVS-067-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Trishakti Diamond Studs",
-   "sku": "VV-ER-18-VVS-068-A-RG",
+   "sku": "VV-ER-14-LAB-068-A-RG",
    "base": "VV-ER-18-VVS-068-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "droplet grace Diamond Studs",
-   "sku": "VV-ER-18-VVS-069-A-RG",
+   "sku": "VV-ER-14-LAB-069-A-RG",
    "base": "VV-ER-18-VVS-069-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Aero Diamond Studs",
-   "sku": "VV-ER-18-VVS-070-A-RG",
+   "sku": "VV-ER-14-LAB-070-A-RG",
    "base": "VV-ER-18-VVS-070-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "dewelle diamond drops",
-   "sku": "VV-ER-18-VVS-071-A-RG",
+   "sku": "VV-ER-14-LAB-071-A-RG",
    "base": "VV-ER-18-VVS-071-A",
    "had": 0,
    "zip": 0,
@@ -620,15 +596,15 @@
   },
   {
    "title": "Blooming rose Diamond Studs",
-   "sku": "VV-ER-18-VVS-072-A-RG",
+   "sku": "VV-ER-14-LAB-072-A-RG",
    "base": "VV-ER-18-VVS-072-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "flora dangling diamond drops",
-   "sku": "VV-ER-18-VVS-073-A-RG",
+   "sku": "VV-ER-14-LAB-073-A-RG",
    "base": "VV-ER-18-VVS-073-A",
    "had": 0,
    "zip": 0,
@@ -636,15 +612,15 @@
   },
   {
    "title": "Halo star Diamond Studs",
-   "sku": "VV-ER-18-VVS-074-A-RG",
+   "sku": "VV-ER-14-LAB-074-A-RG",
    "base": "VV-ER-18-VVS-074-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "petite diamond drops",
-   "sku": "VV-ER-18-VVS-075-A-RG",
+   "sku": "VV-ER-14-LAB-075-A-RG",
    "base": "VV-ER-18-VVS-075-A",
    "had": 0,
    "zip": 0,
@@ -652,23 +628,23 @@
   },
   {
    "title": "geo glow Diamond Studs",
-   "sku": "VV-ER-18-VVS-076-A-RG",
+   "sku": "VV-ER-14-LAB-076-A-RG",
    "base": "VV-ER-18-VVS-076-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "heartdew Diamond Studs",
-   "sku": "VV-ER-18-VVS-077-A-RG",
+   "sku": "VV-ER-14-LAB-077-A-RG",
    "base": "VV-ER-18-VVS-077-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Radiance Diamond Studs",
-   "sku": "VV-ER-18-VVS-078-A-RG",
+   "sku": "VV-ER-14-LAB-078-A-RG",
    "base": "VV-ER-18-VVS-078-A",
    "had": 0,
    "zip": 0,
@@ -676,47 +652,47 @@
   },
   {
    "title": "Eterna  Diamond Studs",
-   "sku": "VV-ER-18-VVS-079-A-RG",
+   "sku": "VV-ER-14-LAB-079-A-RG",
    "base": "VV-ER-18-VVS-079-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Twist and Glow Diamond Studs",
-   "sku": "VV-ER-18-VVS-080-A-RG",
+   "sku": "VV-ER-14-LAB-080-A-RG",
    "base": "VV-ER-18-VVS-080-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "snowfall diamond drops",
-   "sku": "VV-ER-18-VVS-081-A-RG",
+   "sku": "VV-ER-14-LAB-081-A-RG",
    "base": "VV-ER-18-VVS-081-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Divya pushpa Diamond Balis",
-   "sku": "VV-ER-18-VVS-082-A-RG",
+   "sku": "VV-ER-14-LAB-082-A-RG",
    "base": "VV-ER-18-VVS-082-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Floral Diamond Studs",
-   "sku": "VV-ER-18-VVS-083-A-RG",
+   "sku": "VV-ER-14-LAB-083-A-RG",
    "base": "VV-ER-18-VVS-083-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Akriti Diamond Studs",
-   "sku": "VV-ER-18-VVS-084-A-RG",
+   "sku": "VV-ER-14-LAB-084-A-RG",
    "base": "VV-ER-18-VVS-084-A",
    "had": 0,
    "zip": 0,
@@ -724,79 +700,79 @@
   },
   {
    "title": "Regalia Diamond Studs",
-   "sku": "VV-ER-18-VVS-085-A-RG",
+   "sku": "VV-ER-14-LAB-085-A-RG",
    "base": "VV-ER-18-VVS-085-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Fleur Fan Diamond Studs",
-   "sku": "VV-ER-18-VVS-086-A-RG",
+   "sku": "VV-ER-14-LAB-086-A-RG",
    "base": "VV-ER-18-VVS-086-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "snow spring Diamond Studs",
-   "sku": "VV-ER-18-VVS-087-A-RG",
+   "sku": "VV-ER-14-LAB-087-A-RG",
    "base": "VV-ER-18-VVS-087-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Elegant arc Diamond Balis",
-   "sku": "VV-ER-18-VVS-088-A-RG",
+   "sku": "VV-ER-14-LAB-088-A-RG",
    "base": "VV-ER-18-VVS-088-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Flora star Diamond Studs",
-   "sku": "VV-ER-18-VVS-089-A-RG",
+   "sku": "VV-ER-14-LAB-089-A-RG",
    "base": "VV-ER-18-VVS-089-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Midnight blossom Diamond Studs",
-   "sku": "VV-ER-18-VVS-090-A-RG",
+   "sku": "VV-ER-14-LAB-090-A-RG",
    "base": "VV-ER-18-VVS-090-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "blossom Diamond Studs",
-   "sku": "VV-ER-18-VVS-091-A-RG",
+   "sku": "VV-ER-14-LAB-091-A-RG",
    "base": "VV-ER-18-VVS-091-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Dazzle bloom cluster Diamond Studs",
-   "sku": "VV-ER-18-VVS-092-A-RG",
+   "sku": "VV-ER-14-LAB-092-A-RG",
    "base": "VV-ER-18-VVS-092-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Celeste Diamond Studs",
-   "sku": "VV-ER-18-VVS-093-A-RG",
+   "sku": "VV-ER-14-LAB-093-A-RG",
    "base": "VV-ER-18-VVS-093-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Diamond Daisy Diamond Studs",
-   "sku": "VV-ER-18-VVS-094-A-RG",
+   "sku": "VV-ER-14-LAB-094-A-RG",
    "base": "VV-ER-18-VVS-094-A",
    "had": 0,
    "zip": 0,
@@ -804,15 +780,15 @@
   },
   {
    "title": "Petal Prism Diamond Studs",
-   "sku": "VV-ER-18-VVS-095-A-RG",
+   "sku": "VV-ER-14-LAB-095-A-RG",
    "base": "VV-ER-18-VVS-095-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "dangle radiance diamond drops",
-   "sku": "VV-ER-18-VVS-096-A-RG",
+   "sku": "VV-ER-14-LAB-096-A-RG",
    "base": "VV-ER-18-VVS-096-A",
    "had": 0,
    "zip": 0,
@@ -820,7 +796,7 @@
   },
   {
    "title": "Starry bloom Diamond Studs",
-   "sku": "VV-ER-18-VVS-097-A-RG",
+   "sku": "VV-ER-14-LAB-097-A-RG",
    "base": "VV-ER-18-VVS-097-A",
    "had": 0,
    "zip": 0,
@@ -828,15 +804,15 @@
   },
   {
    "title": "Jasmine curve Diamond Balis",
-   "sku": "VV-ER-18-VVS-098-A-RG",
+   "sku": "VV-ER-14-LAB-098-A-RG",
    "base": "VV-ER-18-VVS-098-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Fairy Whisper Diamond Studs",
-   "sku": "VV-ER-18-VVS-099-A-RG",
+   "sku": "VV-ER-14-LAB-099-A-RG",
    "base": "VV-ER-18-VVS-099-A",
    "had": 0,
    "zip": 0,
@@ -844,7 +820,7 @@
   },
   {
    "title": "Tulip diamond drops",
-   "sku": "VV-ER-18-VVS-100-A-RG",
+   "sku": "VV-ER-14-LAB-100-A-RG",
    "base": "VV-ER-18-VVS-100-A",
    "had": 0,
    "zip": 0,
@@ -852,15 +828,15 @@
   },
   {
    "title": "Elara diamond drops",
-   "sku": "VV-ER-18-VVS-101-A-RG",
+   "sku": "VV-ER-14-LAB-101-A-RG",
    "base": "VV-ER-18-VVS-101-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Celeste Flower Diamond Studs",
-   "sku": "VV-ER-18-VVS-102-A-RG",
+   "sku": "VV-ER-14-LAB-102-A-RG",
    "base": "VV-ER-18-VVS-102-A",
    "had": 0,
    "zip": 0,
@@ -868,15 +844,15 @@
   },
   {
    "title": "Fanora Diamond Studs",
-   "sku": "VV-ER-18-VVS-103-A-RG",
+   "sku": "VV-ER-14-LAB-103-A-RG",
    "base": "VV-ER-18-VVS-103-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Flare luxe Diamond Studs",
-   "sku": "VV-ER-18-VVS-104-A-RG",
+   "sku": "VV-ER-14-LAB-104-A-RG",
    "base": "VV-ER-18-VVS-104-A",
    "had": 0,
    "zip": 0,
@@ -884,23 +860,23 @@
   },
   {
    "title": "lustre diamond drops",
-   "sku": "VV-ER-18-VVS-105-A-RG",
+   "sku": "VV-ER-14-LAB-105-A-RG",
    "base": "VV-ER-18-VVS-105-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Golden blossom Diamond Studs",
-   "sku": "VV-ER-18-VVS-106-A-RG",
+   "sku": "VV-ER-14-LAB-106-A-RG",
    "base": "VV-ER-18-VVS-106-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "cascade square diamond drops",
-   "sku": "VV-ER-18-VVS-107-A-RG",
+   "sku": "VV-ER-14-LAB-107-A-RG",
    "base": "VV-ER-18-VVS-107-A",
    "had": 0,
    "zip": 0,
@@ -908,23 +884,23 @@
   },
   {
    "title": "cascade circle diamond drops",
-   "sku": "VV-ER-18-VVS-108-A-RG",
+   "sku": "VV-ER-14-LAB-108-A-RG",
    "base": "VV-ER-18-VVS-108-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Pixie wings Diamond Studs",
-   "sku": "VV-ER-18-VVS-109-A-RG",
+   "sku": "VV-ER-14-LAB-109-A-RG",
    "base": "VV-ER-18-VVS-109-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Agni glow diamond drops",
-   "sku": "VV-ER-18-VVS-110-A-RG",
+   "sku": "VV-ER-14-LAB-110-A-RG",
    "base": "VV-ER-18-VVS-110-A",
    "had": 0,
    "zip": 0,
@@ -932,71 +908,71 @@
   },
   {
    "title": "Spring aura Diamond Studs",
-   "sku": "VV-ER-18-VVS-111-A-RG",
+   "sku": "VV-ER-14-LAB-111-A-RG",
    "base": "VV-ER-18-VVS-111-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Aurora  diamond drops",
-   "sku": "VV-ER-18-VVS-112-A-RG",
+   "sku": "VV-ER-14-LAB-112-A-RG",
    "base": "VV-ER-18-VVS-112-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Triangle flora diamond drops",
-   "sku": "VV-ER-18-VVS-113-A-RG",
+   "sku": "VV-ER-14-LAB-113-A-RG",
    "base": "VV-ER-18-VVS-113-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Petal charm Diamond Studs",
-   "sku": "VV-ER-18-VVS-114-A-RG",
+   "sku": "VV-ER-14-LAB-114-A-RG",
    "base": "VV-ER-18-VVS-114-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Twinkle blossom Diamond Studs",
-   "sku": "VV-ER-18-VVS-115-A-RG",
+   "sku": "VV-ER-14-LAB-115-A-RG",
    "base": "VV-ER-18-VVS-115-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Eternal spark Diamond Studs",
-   "sku": "VV-ER-18-VVS-116-A-RG",
+   "sku": "VV-ER-14-LAB-116-A-RG",
    "base": "VV-ER-18-VVS-116-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Droplet luxe diamond drops",
-   "sku": "VV-ER-18-VVS-117-A-RG",
+   "sku": "VV-ER-14-LAB-117-A-RG",
    "base": "VV-ER-18-VVS-117-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Flora curve diamond drops",
-   "sku": "VV-ER-18-VVS-118-A-RG",
+   "sku": "VV-ER-14-LAB-118-A-RG",
    "base": "VV-ER-18-VVS-118-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Floral symphony Diamond Studs",
-   "sku": "VV-ER-18-VVS-119-A-RG",
+   "sku": "VV-ER-14-LAB-119-A-RG",
    "base": "VV-ER-18-VVS-119-A",
    "had": 0,
    "zip": 0,
@@ -1004,39 +980,39 @@
   },
   {
    "title": "Slide square Diamond Studs",
-   "sku": "VV-ER-18-VVS-120-A-RG",
+   "sku": "VV-ER-14-LAB-120-A-RG",
    "base": "VV-ER-18-VVS-120-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Square cluster Diamond Studs",
-   "sku": "VV-ER-18-VVS-121-A-RG",
+   "sku": "VV-ER-14-LAB-121-A-RG",
    "base": "VV-ER-18-VVS-121-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Perfect fir Diamond Studs",
-   "sku": "VV-ER-18-VVS-122-A-RG",
+   "sku": "VV-ER-14-LAB-122-A-RG",
    "base": "VV-ER-18-VVS-122-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Eteral Flora Diamond Studs",
-   "sku": "VV-ER-18-VVS-123-A-RG",
+   "sku": "VV-ER-14-LAB-123-A-RG",
    "base": "VV-ER-18-VVS-123-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "celeste drop diamond drops",
-   "sku": "VV-ER-18-VVS-124-A-RG",
+   "sku": "VV-ER-14-LAB-124-A-RG",
    "base": "VV-ER-18-VVS-124-A",
    "had": 0,
    "zip": 0,
@@ -1044,7 +1020,7 @@
   },
   {
    "title": "Starlit  diamond drops",
-   "sku": "VV-ER-18-VVS-125-A-RG",
+   "sku": "VV-ER-14-LAB-125-A-RG",
    "base": "VV-ER-18-VVS-125-A",
    "had": 0,
    "zip": 0,
@@ -1052,23 +1028,23 @@
   },
   {
    "title": "Flora diamond drops",
-   "sku": "VV-ER-18-VVS-126-A-RG",
+   "sku": "VV-ER-14-LAB-126-A-RG",
    "base": "VV-ER-18-VVS-126-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Flora bunch diamond drops",
-   "sku": "VV-ER-18-VVS-127-A-RG",
+   "sku": "VV-ER-14-LAB-127-A-RG",
    "base": "VV-ER-18-VVS-127-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Heart stripe diamond drops",
-   "sku": "VV-ER-18-VVS-128-A-RG",
+   "sku": "VV-ER-14-LAB-128-A-RG",
    "base": "VV-ER-18-VVS-128-A",
    "had": 0,
    "zip": 0,
@@ -1076,15 +1052,15 @@
   },
   {
    "title": "Petite flora diamond drops",
-   "sku": "VV-ER-18-VVS-129-A-RG",
+   "sku": "VV-ER-14-LAB-129-A-RG",
    "base": "VV-ER-18-VVS-129-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Flora Nova Diamond Studs",
-   "sku": "VV-ER-18-VVS-130-A-RG",
+   "sku": "VV-ER-14-LAB-130-A-RG",
    "base": "VV-ER-18-VVS-130-A",
    "had": 0,
    "zip": 0,
@@ -1092,7 +1068,7 @@
   },
   {
    "title": "Emerald bloom diamond drops",
-   "sku": "VV-ER-18-VVS-131-A-RG",
+   "sku": "VV-ER-14-LAB-131-A-RG",
    "base": "VV-ER-18-VVS-131-A",
    "had": 0,
    "zip": 0,
@@ -1100,15 +1076,15 @@
   },
   {
    "title": "cresent flora diamond drops",
-   "sku": "VV-ER-18-VVS-132-A-RG",
+   "sku": "VV-ER-14-LAB-132-A-RG",
    "base": "VV-ER-18-VVS-132-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Firework Diamond Studs",
-   "sku": "VV-ER-18-VVS-133-A-RG",
+   "sku": "VV-ER-14-LAB-133-A-RG",
    "base": "VV-ER-18-VVS-133-A",
    "had": 0,
    "zip": 0,
@@ -1116,31 +1092,31 @@
   },
   {
    "title": "Celestial Charm cluster Diamond Studs",
-   "sku": "VV-ER-18-VVS-134-A-RG",
+   "sku": "VV-ER-14-LAB-134-A-RG",
    "base": "VV-ER-18-VVS-134-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Fanopy diamond drops",
-   "sku": "VV-ER-18-VVS-135-A-RG",
+   "sku": "VV-ER-14-LAB-135-A-RG",
    "base": "VV-ER-18-VVS-135-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Glow diamond drops",
-   "sku": "VV-ER-18-VVS-136-A-RG",
+   "sku": "VV-ER-14-LAB-136-A-RG",
    "base": "VV-ER-18-VVS-136-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Ruby ribbon diamond drops",
-   "sku": "VV-ER-18-VVS-137-A-RG",
+   "sku": "VV-ER-14-LAB-137-A-RG",
    "base": "VV-ER-18-VVS-137-A",
    "had": 0,
    "zip": 0,
@@ -1148,39 +1124,39 @@
   },
   {
    "title": "Ruby pear Diamond Studs",
-   "sku": "VV-ER-18-VVS-138-A-RG",
+   "sku": "VV-ER-14-LAB-138-A-RG",
    "base": "VV-ER-18-VVS-138-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Petite Blossom Diamond Balis",
-   "sku": "VV-ER-18-VVS-139-A-RG",
+   "sku": "VV-ER-14-LAB-139-A-RG",
    "base": "VV-ER-18-VVS-139-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Bloom aura Diamond Studs",
-   "sku": "VV-ER-18-VVS-140-A-RG",
+   "sku": "VV-ER-14-LAB-140-A-RG",
    "base": "VV-ER-18-VVS-140-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Geo cascade diamond drops",
-   "sku": "VV-ER-18-VVS-141-A-RG",
+   "sku": "VV-ER-14-LAB-141-A-RG",
    "base": "VV-ER-18-VVS-141-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Blue velvet diamond drops",
-   "sku": "VV-ER-18-VVS-142-A-RG",
+   "sku": "VV-ER-14-LAB-142-A-RG",
    "base": "VV-ER-18-VVS-142-A",
    "had": 0,
    "zip": 0,
@@ -1188,15 +1164,15 @@
   },
   {
    "title": "Starlight petal Diamond Studs",
-   "sku": "VV-ER-18-VVS-143-A-RG",
+   "sku": "VV-ER-14-LAB-143-A-RG",
    "base": "VV-ER-18-VVS-143-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Oval drop diamond studs",
-   "sku": "VV-ER-18-VVS-144-A-RG",
+   "sku": "VV-ER-14-LAB-144-A-RG",
    "base": "VV-ER-18-VVS-144-A",
    "had": 0,
    "zip": 0,
@@ -1204,55 +1180,55 @@
   },
   {
    "title": "Infinity spiral diamond studs",
-   "sku": "VV-ER-18-VVS-145-A-RG",
+   "sku": "VV-ER-14-LAB-145-A-RG",
    "base": "VV-ER-18-VVS-145-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "duo buds diamond drops",
-   "sku": "VV-ER-18-VVS-146-A-RG",
+   "sku": "VV-ER-14-LAB-146-A-RG",
    "base": "VV-ER-18-VVS-146-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Floral dewdrop diamond studs",
-   "sku": "VV-ER-18-VVS-147-A-RG",
+   "sku": "VV-ER-14-LAB-147-A-RG",
    "base": "VV-ER-18-VVS-147-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Flora symmetry diamond drops",
-   "sku": "VV-ER-18-VVS-148-A-RG",
+   "sku": "VV-ER-14-LAB-148-A-RG",
    "base": "VV-ER-18-VVS-148-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Round Halo Diamond drops",
-   "sku": "VV-ER-18-VVS-149-A-RG",
+   "sku": "VV-ER-14-LAB-149-A-RG",
    "base": "VV-ER-18-VVS-149-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Flora sun diamond drops",
-   "sku": "VV-ER-18-VVS-150-A-RG",
+   "sku": "VV-ER-14-LAB-150-A-RG",
    "base": "VV-ER-18-VVS-150-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "akriti dazzle diamond drops",
-   "sku": "VV-ER-18-VVS-151-A-RG",
+   "sku": "VV-ER-14-LAB-151-A-RG",
    "base": "VV-ER-18-VVS-151-A",
    "had": 0,
    "zip": 0,
@@ -1260,47 +1236,47 @@
   },
   {
    "title": "Cascade curve diamond drops",
-   "sku": "VV-ER-18-VVS-152-A-RG",
+   "sku": "VV-ER-14-LAB-152-A-RG",
    "base": "VV-ER-18-VVS-152-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Radiant oval diamond studs",
-   "sku": "VV-ER-18-VVS-153-A-RG",
+   "sku": "VV-ER-14-LAB-153-A-RG",
    "base": "VV-ER-18-VVS-153-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Daisy drop Diamond Balis",
-   "sku": "VV-ER-18-VVS-154-A-RG",
+   "sku": "VV-ER-14-LAB-154-A-RG",
    "base": "VV-ER-18-VVS-154-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Hexa cascade diamond drops",
-   "sku": "VV-ER-18-VVS-155-A-RG",
+   "sku": "VV-ER-14-LAB-155-A-RG",
    "base": "VV-ER-18-VVS-155-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Petal Glow Diamond Studs",
-   "sku": "VV-ER-18-VVS-156-A-RG",
+   "sku": "VV-ER-14-LAB-156-A-RG",
    "base": "VV-ER-18-VVS-156-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Classic J bali diamond studs",
-   "sku": "VV-ER-18-VVS-157-A-RG",
+   "sku": "VV-ER-14-LAB-157-A-RG",
    "base": "VV-ER-18-VVS-157-A",
    "had": 0,
    "zip": 0,
@@ -1308,31 +1284,31 @@
   },
   {
    "title": "Traditional diamond drops",
-   "sku": "VV-ER-18-VVS-158-A-RG",
+   "sku": "VV-ER-14-LAB-158-A-RG",
    "base": "VV-ER-18-VVS-158-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Nova bloom Diamond Balis",
-   "sku": "VV-ER-18-VVS-159-A-RG",
+   "sku": "VV-ER-14-LAB-159-A-RG",
    "base": "VV-ER-18-VVS-159-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Trinity Diamond Studs",
-   "sku": "VV-ER-18-VVS-160-A-RG",
+   "sku": "VV-ER-14-LAB-160-A-RG",
    "base": "VV-ER-18-VVS-160-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Petite hanging diamond drops",
-   "sku": "VV-ER-18-VVS-161-A-RG",
+   "sku": "VV-ER-14-LAB-161-A-RG",
    "base": "VV-ER-18-VVS-161-A",
    "had": 0,
    "zip": 0,
@@ -1340,7 +1316,7 @@
   },
   {
    "title": "Bloomora Diamond Balis",
-   "sku": "VV-ER-18-VVS-162-A-RG",
+   "sku": "VV-ER-14-LAB-162-A-RG",
    "base": "VV-ER-18-VVS-162-A",
    "had": 0,
    "zip": 0,
@@ -1348,7 +1324,7 @@
   },
   {
    "title": "Emerald cascade diamond drops",
-   "sku": "VV-ER-18-VVS-163-A-RG",
+   "sku": "VV-ER-14-LAB-163-A-RG",
    "base": "VV-ER-18-VVS-163-A",
    "had": 0,
    "zip": 0,
@@ -1356,31 +1332,31 @@
   },
   {
    "title": "Crown Edge diamond drop studs",
-   "sku": "VV-ER-18-VVS-164-A-RG",
+   "sku": "VV-ER-14-LAB-164-A-RG",
    "base": "VV-ER-18-VVS-164-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Geo square Diamond Studs",
-   "sku": "VV-ER-18-VVS-165-A-RG",
+   "sku": "VV-ER-14-LAB-165-A-RG",
    "base": "VV-ER-18-VVS-165-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Anarkali diamond drops",
-   "sku": "VV-ER-18-VVS-166-A-RG",
+   "sku": "VV-ER-14-LAB-166-A-RG",
    "base": "VV-ER-18-VVS-166-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Petite Jhumka diamond drops",
-   "sku": "VV-ER-18-VVS-167-A-RG",
+   "sku": "VV-ER-14-LAB-167-A-RG",
    "base": "VV-ER-18-VVS-167-A",
    "had": 0,
    "zip": 0,
@@ -1388,7 +1364,7 @@
   },
   {
    "title": "Bloom cascade Diamond Jhumkis",
-   "sku": "VV-ER-18-VVS-168-A-RG",
+   "sku": "VV-ER-14-LAB-168-A-RG",
    "base": "VV-ER-18-VVS-168-A",
    "had": 0,
    "zip": 0,
@@ -1396,23 +1372,23 @@
   },
   {
    "title": "Flutter down diamond drops",
-   "sku": "VV-ER-18-VVS-169-A-RG",
+   "sku": "VV-ER-14-LAB-169-A-RG",
    "base": "VV-ER-18-VVS-169-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Floral grace Diamond Balis",
-   "sku": "VV-ER-18-VVS-170-A-RG",
+   "sku": "VV-ER-14-LAB-170-A-RG",
    "base": "VV-ER-18-VVS-170-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Twinkle down diamond drops",
-   "sku": "VV-ER-18-VVS-171-A-RG",
+   "sku": "VV-ER-14-LAB-171-A-RG",
    "base": "VV-ER-18-VVS-171-A",
    "had": 0,
    "zip": 0,
@@ -1420,23 +1396,23 @@
   },
   {
    "title": "Emerald Flora diamond drops",
-   "sku": "VV-ER-18-VVS-172-A-RG",
+   "sku": "VV-ER-14-LAB-172-A-RG",
    "base": "VV-ER-18-VVS-172-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Bell charm diamond drops",
-   "sku": "VV-ER-18-VVS-173-A-RG",
+   "sku": "VV-ER-14-LAB-173-A-RG",
    "base": "VV-ER-18-VVS-173-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Bloom curve Diamond Balis",
-   "sku": "VV-ER-18-VVS-174-A-RG",
+   "sku": "VV-ER-14-LAB-174-A-RG",
    "base": "VV-ER-18-VVS-174-A",
    "had": 0,
    "zip": 0,
@@ -1444,7 +1420,7 @@
   },
   {
    "title": "Leaflet diamond drops",
-   "sku": "VV-ER-18-VVS-175-A-RG",
+   "sku": "VV-ER-14-LAB-175-A-RG",
    "base": "VV-ER-18-VVS-175-A",
    "had": 0,
    "zip": 0,
@@ -1452,47 +1428,47 @@
   },
   {
    "title": "Twinkle Hoop Diamond studs",
-   "sku": "VV-ER-18-VVS-176-A-RG",
+   "sku": "VV-ER-14-LAB-176-A-RG",
    "base": "VV-ER-18-VVS-176-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Assymetry diamond drops",
-   "sku": "VV-ER-18-VVS-177-A-RG",
+   "sku": "VV-ER-14-LAB-177-A-RG",
    "base": "VV-ER-18-VVS-177-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Grace curve Diamond Balis",
-   "sku": "VV-ER-18-VVS-178-A-RG",
+   "sku": "VV-ER-14-LAB-178-A-RG",
    "base": "VV-ER-18-VVS-178-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Diya cascade diamond drops",
-   "sku": "VV-ER-18-VVS-179-A-RG",
+   "sku": "VV-ER-14-LAB-179-A-RG",
    "base": "VV-ER-18-VVS-179-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "leaf bunch diamond drops",
-   "sku": "VV-ER-18-VVS-180-A-RG",
+   "sku": "VV-ER-14-LAB-180-A-RG",
    "base": "VV-ER-18-VVS-180-A",
-   "had": 0,
-   "zip": 6,
-   "add": 6
+   "had": 6,
+   "zip": 0,
+   "add": 0
   },
   {
    "title": "Chandeleir diamond drops",
-   "sku": "VV-ER-18-VVS-181-A-RG",
+   "sku": "VV-ER-14-LAB-181-A-RG",
    "base": "VV-ER-18-VVS-181-A",
    "had": 0,
    "zip": 0,
@@ -1500,15 +1476,15 @@
   },
   {
    "title": "ruby royal diamond drops",
-   "sku": "VV-ER-18-VVS-182-A-RG",
+   "sku": "VV-ER-14-LAB-182-A-RG",
    "base": "VV-ER-18-VVS-182-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "Elegant flora diamond drops",
-   "sku": "VV-ER-18-VVS-183-A-RG",
+   "sku": "VV-ER-14-LAB-183-A-RG",
    "base": "VV-ER-18-VVS-183-A",
    "had": 0,
    "zip": 0,
@@ -1516,16 +1492,2096 @@
   },
   {
    "title": "Chain link diamond drops",
-   "sku": "VV-ER-18-VVS-184-A-RG",
+   "sku": "VV-ER-14-LAB-184-A-RG",
    "base": "VV-ER-18-VVS-184-A",
    "had": 6,
-   "zip": 6,
+   "zip": 0,
    "add": 0
   },
   {
    "title": "dazzle drop diamond drops",
-   "sku": "VV-ER-18-VVS-185-A-RG",
+   "sku": "VV-ER-14-LAB-185-A-RG",
    "base": "VV-ER-18-VVS-185-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Everline Band",
+   "sku": "VV-FR-14-LAB-12-001-A-RG",
+   "base": "VV-FR-18-VVS-12-001-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Enduring Spark",
+   "sku": "VV-FR-14-LAB-12-002-A-RG",
+   "base": "VV-FR-18-VVS-12-002-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Petal Glow",
+   "sku": "VV-FR-14-LAB-12-003-A-RG",
+   "base": "VV-FR-18-VVS-12-003-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Queen’s Grace",
+   "sku": "VV-FR-14-LAB-12-004-A-RG",
+   "base": "VV-FR-18-VVS-12-004-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Butterfly Whisper",
+   "sku": "VV-FR-14-LAB-12-005-A-RG",
+   "base": "VV-FR-18-VVS-12-005-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Eternal Loop",
+   "sku": "VV-FR-14-LAB-12-006-A-RG",
+   "base": "VV-FR-18-VVS-12-006-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Floral Whisper",
+   "sku": "VV-FR-14-LAB-12-007-A-RG",
+   "base": "VV-FR-18-VVS-12-007-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Pearlight",
+   "sku": "VV-FR-14-LAB-12-008-A-RG",
+   "base": "VV-FR-18-VVS-12-008-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Soft Edge",
+   "sku": "VV-FR-14-LAB-12-009-A-RG",
+   "base": "VV-FR-18-VVS-12-009-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Blooming Light",
+   "sku": "VV-FR-14-LAB-12-010-A-RG",
+   "base": "VV-FR-18-VVS-12-010-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Petal Promise",
+   "sku": "VV-FR-14-LAB-12-011-A-RG",
+   "base": "VV-FR-18-VVS-12-011-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Double dewdrop",
+   "sku": "VV-FR-14-LAB-12-012-A-RG",
+   "base": "VV-FR-18-VVS-12-012-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Modern Muse",
+   "sku": "VV-FR-14-LAB-12-013-A-RG",
+   "base": "VV-FR-18-VVS-12-013-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Linear Glow",
+   "sku": "VV-FR-14-LAB-12-014-A-RG",
+   "base": "VV-FR-18-VVS-12-014-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Subtle Form",
+   "sku": "VV-FR-14-LAB-12-015-A-RG",
+   "base": "VV-FR-18-VVS-12-015-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Orbit Band",
+   "sku": "VV-FR-14-LAB-12-016-A-RG",
+   "base": "VV-FR-18-VVS-12-016-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Roseglow Ring",
+   "sku": "VV-FR-14-LAB-12-017-A-RG",
+   "base": "VV-FR-18-VVS-12-017-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Blossom Brilliance",
+   "sku": "VV-FR-14-LAB-12-018-A-RG",
+   "base": "VV-FR-18-VVS-12-018-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Infinite Radiance",
+   "sku": "VV-FR-14-LAB-12-019-A-RG",
+   "base": "VV-FR-18-VVS-12-019-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Triangle Form",
+   "sku": "VV-FR-14-LAB-12-020-A-RG",
+   "base": "VV-FR-18-VVS-12-020-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Urban Gleam",
+   "sku": "VV-FR-14-LAB-12-021-A-RG",
+   "base": "VV-FR-18-VVS-12-021-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Everyday Edge",
+   "sku": "VV-FR-14-LAB-12-022-A-RG",
+   "base": "VV-FR-18-VVS-12-022-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Fluid Spark",
+   "sku": "VV-FR-14-LAB-12-023-A-RG",
+   "base": "VV-FR-18-VVS-12-023-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Petite Celebration",
+   "sku": "VV-FR-14-LAB-12-024-A-RG",
+   "base": "VV-FR-18-VVS-12-024-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Halo Brilliance",
+   "sku": "VV-FR-14-LAB-12-025-A-RG",
+   "base": "VV-FR-18-VVS-12-025-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Diamond Axis",
+   "sku": "VV-FR-14-LAB-12-026-A-RG",
+   "base": "VV-FR-18-VVS-12-026-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Bloomline",
+   "sku": "VV-FR-14-LAB-12-027-A-RG",
+   "base": "VV-FR-18-VVS-12-027-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Halo Geometry",
+   "sku": "VV-FR-14-LAB-12-028-A-RG",
+   "base": "VV-FR-18-VVS-12-028-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Modern Grid",
+   "sku": "VV-FR-14-LAB-12-029-A-RG",
+   "base": "VV-FR-18-VVS-12-029-A",
+   "had": 5,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Floral Muse",
+   "sku": "VV-FR-14-LAB-12-030-A-RG",
+   "base": "VV-FR-18-VVS-12-030-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Everyday Authority",
+   "sku": "VV-FR-14-LAB-12-031-A-RG",
+   "base": "VV-FR-18-VVS-12-031-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Petal Dream",
+   "sku": "VV-FR-14-LAB-12-032-A-RG",
+   "base": "VV-FR-18-VVS-12-032-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Crownline Band",
+   "sku": "VV-FR-14-LAB-12-033-A-RG",
+   "base": "VV-FR-18-VVS-12-033-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Circle of Light",
+   "sku": "VV-FR-14-LAB-12-034-A-RG",
+   "base": "VV-FR-18-VVS-12-034-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Sleek Reverie",
+   "sku": "VV-FR-14-LAB-12-035-A-RG",
+   "base": "VV-FR-18-VVS-12-035-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Floral Embrace",
+   "sku": "VV-FR-14-LAB-12-036-A-RG",
+   "base": "VV-FR-18-VVS-12-036-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Triad Gleam",
+   "sku": "VV-FR-14-LAB-12-037-A-RG",
+   "base": "VV-FR-18-VVS-12-037-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Essential Form",
+   "sku": "VV-FR-14-LAB-12-038-A-RG",
+   "base": "VV-FR-18-VVS-12-038-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Floret Shine",
+   "sku": "VV-FR-14-LAB-12-039-A-RG",
+   "base": "VV-FR-18-VVS-12-039-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Linear Poise",
+   "sku": "VV-FR-14-LAB-12-040-A-RG",
+   "base": "VV-FR-18-VVS-12-040-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Point of Light",
+   "sku": "VV-FR-14-LAB-12-041-A-RG",
+   "base": "VV-FR-18-VVS-12-041-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Blooming Star",
+   "sku": "VV-FR-14-LAB-12-042-A-RG",
+   "base": "VV-FR-18-VVS-12-042-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Quiet Brilliance",
+   "sku": "VV-FR-14-LAB-12-043-A-RG",
+   "base": "VV-FR-18-VVS-12-043-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Halo of radiance",
+   "sku": "VV-FR-14-LAB-12-044-A-RG",
+   "base": "VV-FR-18-VVS-12-044-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Petal Cascade",
+   "sku": "VV-FR-14-LAB-12-045-A-RG",
+   "base": "VV-FR-18-VVS-12-045-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Flowing Bloom",
+   "sku": "VV-FR-14-LAB-12-046-A-RG",
+   "base": "VV-FR-18-VVS-12-046-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Petalwing Bloom",
+   "sku": "VV-FR-14-LAB-12-047-A-RG",
+   "base": "VV-FR-18-VVS-12-047-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Dual Arrow",
+   "sku": "VV-FR-14-LAB-12-048-A-RG",
+   "base": "VV-FR-18-VVS-12-048-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Desk to Dinner",
+   "sku": "VV-FR-14-LAB-12-049-A-RG",
+   "base": "VV-FR-18-VVS-12-049-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Rosebud Radiance",
+   "sku": "VV-FR-14-LAB-12-050-A-RG",
+   "base": "VV-FR-18-VVS-12-050-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Moment Spark",
+   "sku": "VV-FR-14-LAB-12-051-A-RG",
+   "base": "VV-FR-18-VVS-12-051-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Arrowpoint",
+   "sku": "VV-FR-14-LAB-12-052-A-RG",
+   "base": "VV-FR-18-VVS-12-052-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Classic Gleam",
+   "sku": "VV-FR-14-LAB-12-053-A-RG",
+   "base": "VV-FR-18-VVS-12-053-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Petal Charm",
+   "sku": "VV-FR-14-LAB-12-054-A-RG",
+   "base": "VV-FR-18-VVS-12-054-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "The Daily Curve",
+   "sku": "VV-FR-14-LAB-12-055-A-RG",
+   "base": "VV-FR-18-VVS-12-055-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Facet Form",
+   "sku": "VV-FR-14-LAB-12-056-A-RG",
+   "base": "VV-FR-18-VVS-12-056-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Timeless Vows",
+   "sku": "VV-FR-14-LAB-12-057-A-RG",
+   "base": "VV-FR-18-VVS-12-057-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Subtle Statement",
+   "sku": "VV-FR-14-LAB-12-058-A-RG",
+   "base": "VV-FR-18-VVS-12-058-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Modern Flow",
+   "sku": "VV-FR-14-LAB-12-059-A-RG",
+   "base": "VV-FR-18-VVS-12-059-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Petalform",
+   "sku": "VV-FR-14-LAB-12-060-A-RG",
+   "base": "VV-FR-18-VVS-12-060-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Urban Curve",
+   "sku": "VV-FR-14-LAB-12-061-A-RG",
+   "base": "VV-FR-18-VVS-12-061-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Meadowlight",
+   "sku": "VV-FR-14-LAB-12-062-A-RG",
+   "base": "VV-FR-18-VVS-12-062-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "The Workday Ring",
+   "sku": "VV-FR-14-LAB-12-063-A-RG",
+   "base": "VV-FR-18-VVS-12-063-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Everyday Arc",
+   "sku": "VV-FR-14-LAB-12-064-A-RG",
+   "base": "VV-FR-18-VVS-12-064-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Minimal Muse",
+   "sku": "VV-FR-14-LAB-12-065-A-RG",
+   "base": "VV-FR-18-VVS-12-065-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Form & Light",
+   "sku": "VV-FR-14-LAB-12-066-A-RG",
+   "base": "VV-FR-18-VVS-12-066-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Sculpted Spark",
+   "sku": "VV-FR-14-LAB-12-067-A-RG",
+   "base": "VV-FR-18-VVS-12-067-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Workday Gleam",
+   "sku": "VV-FR-14-LAB-12-068-A-RG",
+   "base": "VV-FR-18-VVS-12-068-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Soft Bloom",
+   "sku": "VV-FR-14-LAB-12-069-A-RG",
+   "base": "VV-FR-18-VVS-12-069-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Bloom in Motion",
+   "sku": "VV-FR-14-LAB-12-070-A-RG",
+   "base": "VV-FR-18-VVS-12-070-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Floral Impression",
+   "sku": "VV-FR-14-LAB-12-071-A-RG",
+   "base": "VV-FR-18-VVS-12-071-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Professional Glow",
+   "sku": "VV-FR-14-LAB-12-072-A-RG",
+   "base": "VV-FR-18-VVS-12-072-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Quiet Professional",
+   "sku": "VV-FR-14-LAB-12-073-A-RG",
+   "base": "VV-FR-18-VVS-12-073-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Modern Classic",
+   "sku": "VV-FR-14-LAB-12-074-A-RG",
+   "base": "VV-FR-18-VVS-12-074-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Celebration Light",
+   "sku": "VV-FR-14-LAB-12-075-A-RG",
+   "base": "VV-FR-18-VVS-12-075-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Modern Line",
+   "sku": "VV-FR-14-LAB-12-076-A-RG",
+   "base": "VV-FR-18-VVS-12-076-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Triple Oval Link",
+   "sku": "VV-FR-14-LAB-12-077-A-RG",
+   "base": "VV-FR-18-VVS-12-077-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Petal Whirl",
+   "sku": "VV-FR-14-LAB-12-078-A-RG",
+   "base": "VV-FR-18-VVS-12-078-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Modern Blossom",
+   "sku": "VV-FR-14-LAB-12-079-A-RG",
+   "base": "VV-FR-18-VVS-12-079-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Occasion Glow",
+   "sku": "VV-FR-14-LAB-12-080-A-RG",
+   "base": "VV-FR-18-VVS-12-080-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Sculpted Petals",
+   "sku": "VV-FR-14-LAB-12-081-A-RG",
+   "base": "VV-FR-18-VVS-12-081-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Blossom Grace",
+   "sku": "VV-FR-14-LAB-12-082-A-RG",
+   "base": "VV-FR-18-VVS-12-082-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Chevron Spark",
+   "sku": "VV-FR-14-LAB-12-083-A-RG",
+   "base": "VV-FR-18-VVS-12-083-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Flora in Form",
+   "sku": "VV-FR-14-LAB-12-084-A-RG",
+   "base": "VV-FR-18-VVS-12-084-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Gathering Grace",
+   "sku": "VV-FR-14-LAB-12-085-A-RG",
+   "base": "VV-FR-18-VVS-12-085-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Contemporary muse",
+   "sku": "VV-FR-14-LAB-12-086-A-RG",
+   "base": "VV-FR-18-VVS-12-086-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Everbright Halo",
+   "sku": "VV-FR-14-LAB-12-087-A-RG",
+   "base": "VV-FR-18-VVS-12-087-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Moment of Light",
+   "sku": "VV-FR-14-LAB-12-088-A-RG",
+   "base": "VV-FR-18-VVS-12-088-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Petal Radiance",
+   "sku": "VV-FR-14-LAB-12-089-A-RG",
+   "base": "VV-FR-18-VVS-12-089-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Quiet Curve",
+   "sku": "VV-FR-14-LAB-12-090-A-RG",
+   "base": "VV-FR-18-VVS-12-090-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Flora Belle",
+   "sku": "VV-FR-14-LAB-12-091-A-RG",
+   "base": "VV-FR-18-VVS-12-091-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Evening Whisper",
+   "sku": "VV-FR-14-LAB-12-092-A-RG",
+   "base": "VV-FR-18-VVS-12-092-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Small Spark",
+   "sku": "VV-FR-14-LAB-12-093-A-RG",
+   "base": "VV-FR-18-VVS-12-093-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Teardrop Elegance",
+   "sku": "VV-FR-14-LAB-12-094-A-RG",
+   "base": "VV-FR-18-VVS-12-094-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Daisy Radiance",
+   "sku": "VV-FR-14-LAB-12-095-A-RG",
+   "base": "VV-FR-18-VVS-12-095-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Dewlit Blossom",
+   "sku": "VV-FR-14-LAB-12-096-A-RG",
+   "base": "VV-FR-18-VVS-12-096-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Floral Reverie",
+   "sku": "VV-FR-14-LAB-12-097-A-RG",
+   "base": "VV-FR-18-VVS-12-097-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Future Classic",
+   "sku": "VV-FR-14-LAB-12-098-A-RG",
+   "base": "VV-FR-18-VVS-12-098-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Luminous Embrace",
+   "sku": "VV-FR-14-LAB-12-099-A-RG",
+   "base": "VV-FR-18-VVS-12-099-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Urban Form",
+   "sku": "VV-FR-14-LAB-12-100-A-RG",
+   "base": "VV-FR-18-VVS-12-100-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Blooming Halo",
+   "sku": "VV-FR-14-LAB-12-101-A-RG",
+   "base": "VV-FR-18-VVS-12-101-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Everbloom",
+   "sku": "VV-FR-14-LAB-12-102-A-RG",
+   "base": "VV-FR-18-VVS-12-102-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Heritage Brilliance",
+   "sku": "VV-FR-14-LAB-12-103-A-RG",
+   "base": "VV-FR-18-VVS-12-103-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Office Edit",
+   "sku": "VV-FR-14-LAB-12-104-A-RG",
+   "base": "VV-FR-18-VVS-12-104-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Square Radiance",
+   "sku": "VV-FR-14-LAB-12-105-A-RG",
+   "base": "VV-FR-18-VVS-12-105-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Modern Brilliance",
+   "sku": "VV-FR-14-LAB-12-106-A-RG",
+   "base": "VV-FR-18-VVS-12-106-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Polished Poise",
+   "sku": "VV-FR-14-LAB-12-107-A-RG",
+   "base": "VV-FR-18-VVS-12-107-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Special Day Shine",
+   "sku": "VV-FR-14-LAB-12-108-A-RG",
+   "base": "VV-FR-18-VVS-12-108-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "A Little Radiance",
+   "sku": "VV-FR-14-LAB-12-109-A-RG",
+   "base": "VV-FR-18-VVS-12-109-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Sculpted Light",
+   "sku": "VV-FR-14-LAB-12-110-A-RG",
+   "base": "VV-FR-18-VVS-12-110-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Minimal Edge",
+   "sku": "VV-FR-14-LAB-12-111-A-RG",
+   "base": "VV-FR-18-VVS-12-111-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Petite Elegance",
+   "sku": "VV-FR-14-LAB-12-112-A-RG",
+   "base": "VV-FR-18-VVS-12-112-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Petite Radiance",
+   "sku": "VV-FR-14-LAB-12-113-A-RG",
+   "base": "VV-FR-18-VVS-12-113-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "New Perspective",
+   "sku": "VV-FR-14-LAB-12-114-A-RG",
+   "base": "VV-FR-18-VVS-12-114-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Endless loop",
+   "sku": "VV-FR-14-LAB-12-115-A-RG",
+   "base": "VV-FR-18-VVS-12-115-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Blossom Halo",
+   "sku": "VV-FR-14-LAB-12-116-A-RG",
+   "base": "VV-FR-18-VVS-12-116-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Sculpted Brilliance",
+   "sku": "VV-FR-14-LAB-12-117-A-RG",
+   "base": "VV-FR-18-VVS-12-117-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Gathering Glow",
+   "sku": "VV-FR-14-LAB-12-118-A-RG",
+   "base": "VV-FR-18-VVS-12-118-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Bold Brilliance",
+   "sku": "VV-FR-14-LAB-12-119-A-RG",
+   "base": "VV-FR-18-VVS-12-119-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Contemporary Glow",
+   "sku": "VV-FR-14-LAB-12-120-A-RG",
+   "base": "VV-FR-18-VVS-12-120-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Rosette Brilliance",
+   "sku": "VV-FR-14-LAB-12-121-A-RG",
+   "base": "VV-FR-18-VVS-12-121-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Linear Luxe",
+   "sku": "VV-FR-14-LAB-12-122-A-RG",
+   "base": "VV-FR-18-VVS-12-122-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "V-Crown Brilliance",
+   "sku": "VV-FR-14-LAB-12-123-A-RG",
+   "base": "VV-FR-18-VVS-12-123-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Garden Gleam",
+   "sku": "VV-FR-14-LAB-12-124-A-RG",
+   "base": "VV-FR-18-VVS-12-124-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Fresh Form",
+   "sku": "VV-FR-14-LAB-12-125-A-RG",
+   "base": "VV-FR-18-VVS-12-125-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Orbit",
+   "sku": "VV-FR-14-LAB-12-126-A-RG",
+   "base": "VV-FR-18-VVS-12-126-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Grandeur",
+   "sku": "VV-FR-14-LAB-12-127-A-RG",
+   "base": "VV-FR-18-VVS-12-127-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Lumen Band",
+   "sku": "VV-FR-14-LAB-12-128-A-RG",
+   "base": "VV-FR-18-VVS-12-128-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Evening Charm",
+   "sku": "VV-FR-14-LAB-12-129-A-RG",
+   "base": "VV-FR-18-VVS-12-129-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Bloomline",
+   "sku": "VV-FR-14-LAB-12-130-A-RG",
+   "base": "VV-FR-18-VVS-12-130-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Evening Statement",
+   "sku": "VV-FR-14-LAB-12-131-A-RG",
+   "base": "VV-FR-18-VVS-12-131-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Regal Presence",
+   "sku": "VV-FR-14-LAB-12-132-A-RG",
+   "base": "VV-FR-18-VVS-12-132-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Vertex",
+   "sku": "VV-FR-14-LAB-12-133-A-RG",
+   "base": "VV-FR-18-VVS-12-133-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Wildflower Spark",
+   "sku": "VV-FR-14-LAB-12-134-A-RG",
+   "base": "VV-FR-18-VVS-12-134-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Bluebell Bloom",
+   "sku": "VV-FR-14-LAB-12-135-A-RG",
+   "base": "VV-FR-18-VVS-12-135-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Graceful Occasion",
+   "sku": "VV-FR-14-LAB-12-136-A-RG",
+   "base": "VV-FR-18-VVS-12-136-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Modern Signet",
+   "sku": "VV-FR-14-LAB-12-137-A-RG",
+   "base": "VV-FR-18-VVS-12-137-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Everyday Icon",
+   "sku": "VV-FR-14-LAB-12-138-A-RG",
+   "base": "VV-FR-18-VVS-12-138-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Sacred Glow",
+   "sku": "VV-FR-14-LAB-12-139-A-RG",
+   "base": "VV-FR-18-VVS-12-139-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Eternal Tradition",
+   "sku": "VV-FR-14-LAB-12-140-A-RG",
+   "base": "VV-FR-18-VVS-12-140-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Legacy line",
+   "sku": "VV-FR-14-LAB-12-141-A-RG",
+   "base": "VV-FR-18-VVS-12-141-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Floral Crown",
+   "sku": "VV-FR-14-LAB-12-142-A-RG",
+   "base": "VV-FR-18-VVS-12-142-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Bold Horizon",
+   "sku": "VV-FR-14-LAB-12-143-A-RG",
+   "base": "VV-FR-18-VVS-12-143-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Little Luxe",
+   "sku": "VV-FR-14-LAB-12-144-A-RG",
+   "base": "VV-FR-18-VVS-12-144-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Gardenia Glow",
+   "sku": "VV-FR-14-LAB-12-145-A-RG",
+   "base": "VV-FR-18-VVS-12-145-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Urban Edge",
+   "sku": "VV-FR-14-LAB-12-146-A-RG",
+   "base": "VV-FR-18-VVS-12-146-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Special Moment",
+   "sku": "VV-FR-14-LAB-12-147-A-RG",
+   "base": "VV-FR-18-VVS-12-147-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Heritage Spark",
+   "sku": "VV-FR-14-LAB-12-148-A-RG",
+   "base": "VV-FR-18-VVS-12-148-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Bold Radiance",
+   "sku": "VV-FR-14-LAB-12-149-A-RG",
+   "base": "VV-FR-18-VVS-12-149-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Soft Celebration",
+   "sku": "VV-FR-14-LAB-12-150-A-RG",
+   "base": "VV-FR-18-VVS-12-150-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Blooming Grace",
+   "sku": "VV-FR-14-LAB-12-151-A-RG",
+   "base": "VV-FR-18-VVS-12-151-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Regal Crest",
+   "sku": "VV-FR-14-LAB-12-152-A-RG",
+   "base": "VV-FR-18-VVS-12-152-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Solitaire Grace",
+   "sku": "VV-FR-14-LAB-12-153-A-RG",
+   "base": "VV-FR-18-VVS-12-153-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Golden Hour Glamour",
+   "sku": "VV-FR-14-LAB-12-154-A-RG",
+   "base": "VV-FR-18-VVS-12-154-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Solitaire Radiance",
+   "sku": "VV-FR-14-LAB-12-155-A-RG",
+   "base": "VV-FR-18-VVS-12-155-A",
+   "had": 6,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Blueleaf  Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-001-A-RG",
+   "base": "VV-BR-18-VVS-001-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Celeste Glow Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-002-A-RG",
+   "base": "VV-BR-18-VVS-002-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Click & Charm square Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-003-A-RG",
+   "base": "VV-BR-18-VVS-003-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Click & Charm flower Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-004-A-RG",
+   "base": "VV-BR-18-VVS-004-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Hearts in Harmony Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-005-A-RG",
+   "base": "VV-BR-18-VVS-005-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Eternal Spark Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-006-A-RG",
+   "base": "VV-BR-18-VVS-006-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Everyday Grace Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-007-A-RG",
+   "base": "VV-BR-18-VVS-007-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Emerald Envy Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-008-A-RG",
+   "base": "VV-BR-18-VVS-008-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Twinkle Line Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-009-A-RG",
+   "base": "VV-BR-18-VVS-009-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Bloom Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-010-A-RG",
+   "base": "VV-BR-18-VVS-010-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Sapphire Halo Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-011-A-RG",
+   "base": "VV-BR-18-VVS-011-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Luxe line Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-012-A-RG",
+   "base": "VV-BR-18-VVS-012-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Spark bolt Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-013-A-RG",
+   "base": "VV-BR-18-VVS-013-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Sapphire Radiance Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-014-A-RG",
+   "base": "VV-BR-18-VVS-014-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Aurora Elegance Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-015-A-RG",
+   "base": "VV-BR-18-VVS-015-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Radiant Rhythm Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-016-A-RG",
+   "base": "VV-BR-18-VVS-016-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Ruby royale Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-017-A-RG",
+   "base": "VV-BR-18-VVS-017-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Swirl & sparkle Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-018-A-RG",
+   "base": "VV-BR-18-VVS-018-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Royal Splendour Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-019-A-RG",
+   "base": "VV-BR-18-VVS-019-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Green Goddess Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-020-A-RG",
+   "base": "VV-BR-18-VVS-020-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Link & Glow Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-021-A-RG",
+   "base": "VV-BR-18-VVS-021-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Dazzle Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-022-A-RG",
+   "base": "VV-BR-18-VVS-022-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Knot & glow Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-023-A-RG",
+   "base": "VV-BR-18-VVS-023-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Serene Luxe Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-024-A-RG",
+   "base": "VV-BR-18-VVS-024-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Regal square Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-025-A-RG",
+   "base": "VV-BR-18-VVS-025-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Classsic Tennis Diamond Bracelet",
+   "sku": "VV-BR-14-LAB-026-A-RG",
+   "base": "VV-BR-18-VVS-026-A",
+   "had": 0,
+   "zip": 6,
+   "add": 6
+  },
+  {
+   "title": "Torana Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-001-A-RG",
+   "base": "VV-TN-18-VVS-001-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Shree Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-002-A-RG",
+   "base": "VV-TN-18-VVS-002-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Rekha Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-003-A-RG",
+   "base": "VV-TN-18-VVS-003-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Kalyani Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-004-A-RG",
+   "base": "VV-TN-18-VVS-004-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Vaidehi Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-005-A-RG",
+   "base": "VV-TN-18-VVS-005-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Trayi Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-006-A-RG",
+   "base": "VV-TN-18-VVS-006-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Sumana Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-007-A-RG",
+   "base": "VV-TN-18-VVS-007-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Kali Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-008-A-RG",
+   "base": "VV-TN-18-VVS-008-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Arundhati Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-009-A-RG",
+   "base": "VV-TN-18-VVS-009-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Vikas Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-010-A-RG",
+   "base": "VV-TN-18-VVS-010-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Patra Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-011-A-RG",
+   "base": "VV-TN-18-VVS-011-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Padma Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-012-A-RG",
+   "base": "VV-TN-18-VVS-012-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Manjari Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-013-A-RG",
+   "base": "VV-TN-18-VVS-013-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Chatura Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-014-A-RG",
+   "base": "VV-TN-18-VVS-014-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Vastram Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-015-A-RG",
+   "base": "VV-TN-18-VVS-015-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Kanti Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-016-A-RG",
+   "base": "VV-TN-18-VVS-016-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Ruchi Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-017-A-RG",
+   "base": "VV-TN-18-VVS-017-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Patrika Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-018-A-RG",
+   "base": "VV-TN-18-VVS-018-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Saubhagya Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-019-A-RG",
+   "base": "VV-TN-18-VVS-019-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Shubham Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-020-A-RG",
+   "base": "VV-TN-18-VVS-020-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Gauri Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-021-A-RG",
+   "base": "VV-TN-18-VVS-021-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Sumangali Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-022-A-RG",
+   "base": "VV-TN-18-VVS-022-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Nandini Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-023-A-RG",
+   "base": "VV-TN-18-VVS-023-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Padmavati Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-024-A-RG",
+   "base": "VV-TN-18-VVS-024-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Saanvi Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-025-A-RG",
+   "base": "VV-TN-18-VVS-025-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Meenakshi Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-026-A-RG",
+   "base": "VV-TN-18-VVS-026-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Patanga Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-027-A-RG",
+   "base": "VV-TN-18-VVS-027-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Bindu Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-028-A-RG",
+   "base": "VV-TN-18-VVS-028-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Jala Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-029-A-RG",
+   "base": "VV-TN-18-VVS-029-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Parna Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-030-A-RG",
+   "base": "VV-TN-18-VVS-030-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Ratna Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-031-A-RG",
+   "base": "VV-TN-18-VVS-031-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Bandhana Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-032-A-RG",
+   "base": "VV-TN-18-VVS-032-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Chandrika Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-033-A-RG",
+   "base": "VV-TN-18-VVS-033-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Nakshatra Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-034-A-RG",
+   "base": "VV-TN-18-VVS-034-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Tara Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-035-A-RG",
+   "base": "VV-TN-18-VVS-035-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Padmini Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-036-A-RG",
+   "base": "VV-TN-18-VVS-036-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Mayura Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-037-A-RG",
+   "base": "VV-TN-18-VVS-037-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Parijata Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-038-A-RG",
+   "base": "VV-TN-18-VVS-038-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Amara Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-039-A-RG",
+   "base": "VV-TN-18-VVS-039-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Kusuma Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-040-A-RG",
+   "base": "VV-TN-18-VVS-040-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Vriksha Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-041-A-RG",
+   "base": "VV-TN-18-VVS-041-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Vasantha Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-042-A-RG",
+   "base": "VV-TN-18-VVS-042-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Lavanya Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-043-A-RG",
+   "base": "VV-TN-18-VVS-043-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Annapurna Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-044-A-RG",
+   "base": "VV-TN-18-VVS-044-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "parinaya Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-045-A-RG",
+   "base": "VV-TN-18-VVS-045-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Prana Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-046-A-RG",
+   "base": "VV-TN-18-VVS-046-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "subhamastu Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-047-A-RG",
+   "base": "VV-TN-18-VVS-047-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Saptapadi Mangalsutra pendant",
+   "sku": "VV-TN-14-LAB-048-A-RG",
+   "base": "VV-TN-18-VVS-048-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Dainty Duo Diamond Chain",
+   "sku": "VV-NK-14-LAB-001-A-RG",
+   "base": "VV-NK-18-VVS-001-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Élan Diamond Necklace",
+   "sku": "VV-NK-14-LAB-002-A-RG",
+   "base": "VV-NK-18-VVS-002-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Petite Royale Diamond Necklace",
+   "sku": "VV-NK-14-LAB-003-A-RG",
+   "base": "VV-NK-18-VVS-003-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Spiral Aura Diamond Necklace",
+   "sku": "VV-NK-14-LAB-004-A-RG",
+   "base": "VV-NK-18-VVS-004-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Moonlight Grace Diamond Necklace",
+   "sku": "VV-NK-14-LAB-005-A-RG",
+   "base": "VV-NK-18-VVS-005-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Golden grace Diamond Necklace",
+   "sku": "VV-NK-14-LAB-006-A-RG",
+   "base": "VV-NK-18-VVS-006-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Emerald bloom Diamond Necklace",
+   "sku": "VV-NK-14-LAB-007-A-RG",
+   "base": "VV-NK-18-VVS-007-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Celeste Charm Diamond Necklace",
+   "sku": "VV-NK-14-LAB-008-A-RG",
+   "base": "VV-NK-18-VVS-008-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Emerald swirl Diamond Necklace",
+   "sku": "VV-NK-14-LAB-009-A-RG",
+   "base": "VV-NK-18-VVS-009-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Prism Luxe Diamond Necklace",
+   "sku": "VV-NK-14-LAB-010-A-RG",
+   "base": "VV-NK-18-VVS-010-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Branching Beauty Diamond Necklace",
+   "sku": "VV-NK-14-LAB-011-A-RG",
+   "base": "VV-NK-18-VVS-011-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Emerald Grid Diamond Necklace",
+   "sku": "VV-NK-14-LAB-012-A-RG",
+   "base": "VV-NK-18-VVS-012-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Dazzling Drizzle  Diamond Necklace",
+   "sku": "VV-NK-14-LAB-013-A-RG",
+   "base": "VV-NK-18-VVS-013-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Dainty Allure  Diamond Necklace",
+   "sku": "VV-NK-14-LAB-014-A-RG",
+   "base": "VV-NK-18-VVS-014-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Dual Bloom Diamond Necklace",
+   "sku": "VV-NK-14-LAB-015-A-RG",
+   "base": "VV-NK-18-VVS-015-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Sapphire Edge  Diamond Necklace",
+   "sku": "VV-NK-14-LAB-016-A-RG",
+   "base": "VV-NK-18-VVS-016-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Triple Charm Diamond Necklace",
+   "sku": "VV-NK-14-LAB-017-A-RG",
+   "base": "VV-NK-18-VVS-017-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Leafline Diamond Necklace",
+   "sku": "VV-NK-14-LAB-018-A-RG",
+   "base": "VV-NK-18-VVS-018-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Tulip Grace Diamond Necklace",
+   "sku": "VV-NK-14-LAB-019-A-RG",
+   "base": "VV-NK-18-VVS-019-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Prism Drops Diamond Necklace",
+   "sku": "VV-NK-14-LAB-020-A-RG",
+   "base": "VV-NK-18-VVS-020-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Circle Symphony Diamond Necklace",
+   "sku": "VV-NK-14-LAB-021-A-RG",
+   "base": "VV-NK-18-VVS-021-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Emerald vine Diamond Necklace",
+   "sku": "VV-NK-14-LAB-022-A-RG",
+   "base": "VV-NK-18-VVS-022-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Ethereal Grace Diamond Necklace",
+   "sku": "VV-NK-14-LAB-023-A-RG",
+   "base": "VV-NK-18-VVS-023-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Swirl Grace Diamond Necklace",
+   "sku": "VV-NK-14-LAB-024-A-RG",
+   "base": "VV-NK-18-VVS-024-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Everyday Éclat Diamond Necklace",
+   "sku": "VV-NK-14-LAB-025-A-RG",
+   "base": "VV-NK-18-VVS-025-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Whispering Diamond Necklace",
+   "sku": "VV-NK-14-LAB-026-A-RG",
+   "base": "VV-NK-18-VVS-026-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Little Moments Diamond Necklace",
+   "sku": "VV-NK-14-LAB-027-A-RG",
+   "base": "VV-NK-18-VVS-027-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Petite Radiance  Diamond Necklace",
+   "sku": "VV-NK-14-LAB-028-A-RG",
+   "base": "VV-NK-18-VVS-028-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Diamond tip cascade necklace",
+   "sku": "VV-NK-14-LAB-029-A-RG",
+   "base": "VV-NK-18-VVS-029-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Timeless Charm  Diamond Necklace",
+   "sku": "VV-NK-14-LAB-030-A-RG",
+   "base": "VV-NK-18-VVS-030-A",
+   "had": 0,
+   "zip": 0,
+   "add": 0
+  },
+  {
+   "title": "Lumière Diamond Necklace",
+   "sku": "VV-NK-14-LAB-031-A-RG",
+   "base": "VV-NK-18-VVS-031-A",
    "had": 0,
    "zip": 0,
    "add": 0
