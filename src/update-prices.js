@@ -12,6 +12,7 @@ const MUT = `mutation($productId: ID!, $variants: [ProductVariantsBulkInput!]!) 
   productVariantsBulkUpdate(productId: $productId, variants: $variants) { userErrors { field message } } }`;
 
 let updated = 0, unchanged = 0, skipped = 0, blocked = 0, errors = 0;
+const jobs = [];
 for await (const p of iterateProducts(true)) {
   const pSpec = mfMap(p);
   const changes = [];
@@ -26,20 +27,31 @@ for await (const p of iterateProducts(true)) {
     if (CFG.maxChangePct > 0 && old > 0 && pct > CFG.maxChangePct) {
       blocked++; console.log(`  BLOCK ${label} — ${old} -> ${calc.price} (${pct.toFixed(1)}% > MAX_CHANGE_PCT ${CFG.maxChangePct}%)`); continue;
     }
-    console.log(`  ${CFG.dryRun ? 'would' : 'set  '} ${label}: ${old} -> ${calc.price}`);
     const input = { id: v.id, price: calc.price.toFixed(2) };
     if (CFG.setCompareAt) input.compareAtPrice = null;
     changes.push(input);
   }
   if (!changes.length || CFG.dryRun) { if (CFG.dryRun) updated += changes.length; continue; }
-  try {
-    const d = await gql(MUT, { productId: p.id, variants: changes });
-    const errs = d.productVariantsBulkUpdate.userErrors;
-    if (errs.length) { errors += changes.length; console.error(`  ERROR ${p.title}: ${JSON.stringify(errs)}`); }
-    else updated += changes.length;
-  } catch (e) { errors += changes.length; console.error(`  ERROR ${p.title}: ${e.message}`); }
-  await sleep(250);
+  jobs.push({ p, changes });
 }
+
+// Save products in parallel (gql() backs off automatically when Shopify throttles).
+const CONC = Number(process.env.SYNC_CONCURRENCY || 8);
+let next = 0;
+async function worker() {
+  while (next < jobs.length) {
+    const { p, changes } = jobs[next++];
+    try {
+      const d = await gql(MUT, { productId: p.id, variants: changes });
+      const errs = d.productVariantsBulkUpdate.userErrors;
+      if (errs.length) { errors += changes.length; console.error(`  ERROR ${p.title}: ${JSON.stringify(errs)}`); }
+      else updated += changes.length;
+    } catch (e) { errors += changes.length; console.error(`  ERROR ${p.title}: ${e.message}`); }
+  }
+}
+const t0 = Date.now();
+await Promise.all(Array.from({ length: CONC }, worker));
+if (jobs.length) console.log(`Saved ${jobs.length} products in ${((Date.now() - t0) / 1000).toFixed(1)}s (concurrency ${CONC})`);
 
 // Publish today's rate to shop metafields so the theme can show it: {{ shop.metafields.pricing.gold_24k_10g }}
 if (!CFG.dryRun) {
