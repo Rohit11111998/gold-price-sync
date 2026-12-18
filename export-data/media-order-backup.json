@@ -1,618 +1,186 @@
 {
- "sculpted-light": [
-  "gid://shopify/MediaImage/34711010607158",
-  "gid://shopify/MediaImage/34711010639926",
-  "gid://shopify/MediaImage/34711010672694",
-  "gid://shopify/MediaImage/34711010705462",
-  "gid://shopify/MediaImage/34711010738230",
-  "gid://shopify/MediaImage/34711010770998"
- ],
- "square-radiance": [
-  "gid://shopify/MediaImage/34711017717814",
-  "gid://shopify/MediaImage/34711017750582",
-  "gid://shopify/MediaImage/34711017783350",
-  "gid://shopify/MediaImage/34711017816118",
-  "gid://shopify/MediaImage/34711017848886",
-  "gid://shopify/MediaImage/34711017881654"
- ],
- "office-edit": [
-  "gid://shopify/MediaImage/34290001150006",
-  "gid://shopify/MediaImage/34711022272566",
-  "gid://shopify/MediaImage/34711022305334",
-  "gid://shopify/MediaImage/34711022338102",
-  "gid://shopify/MediaImage/34711022370870",
-  "gid://shopify/MediaImage/34711022403638"
- ],
- "heritage-brilliance": [
-  "gid://shopify/MediaImage/34711024336950",
-  "gid://shopify/MediaImage/34711024369718",
-  "gid://shopify/MediaImage/34711024402486",
-  "gid://shopify/MediaImage/34711024435254",
-  "gid://shopify/MediaImage/34711024468022",
-  "gid://shopify/MediaImage/34711024500790"
- ],
- "blooming-halo": [
-  "gid://shopify/MediaImage/34711025647670",
-  "gid://shopify/MediaImage/34711025680438",
-  "gid://shopify/MediaImage/34711025713206",
-  "gid://shopify/MediaImage/34711025745974",
-  "gid://shopify/MediaImage/34711025778742",
-  "gid://shopify/MediaImage/34711025811510"
- ],
- "urban-form": [
-  "gid://shopify/MediaImage/34711027089462",
-  "gid://shopify/MediaImage/34711027122230",
-  "gid://shopify/MediaImage/34711027154998",
-  "gid://shopify/MediaImage/34711027187766",
-  "gid://shopify/MediaImage/34711027220534",
-  "gid://shopify/MediaImage/34711027253302"
- ],
- "luminous-embrace": [
-  "gid://shopify/MediaImage/34290002395190",
-  "gid://shopify/MediaImage/34711029973046",
-  "gid://shopify/MediaImage/34711030005814",
-  "gid://shopify/MediaImage/34711030038582",
-  "gid://shopify/MediaImage/34711030071350",
-  "gid://shopify/MediaImage/34711030104118"
- ],
- "future-classic": [
-  "gid://shopify/MediaImage/34711035183158",
-  "gid://shopify/MediaImage/34711035215926",
-  "gid://shopify/MediaImage/34711035248694",
-  "gid://shopify/MediaImage/34711035281462",
-  "gid://shopify/MediaImage/34711035314230",
-  "gid://shopify/MediaImage/34711035346998"
- ],
- "floral-reverie": [
-  "gid://shopify/MediaImage/34290003443766",
-  "gid://shopify/MediaImage/34711037018166",
-  "gid://shopify/MediaImage/34711037050934",
-  "gid://shopify/MediaImage/34711037083702",
-  "gid://shopify/MediaImage/34711037116470",
-  "gid://shopify/MediaImage/34711037149238"
- ],
- "daisy-radiance": [
-  "gid://shopify/MediaImage/34711037607990",
-  "gid://shopify/MediaImage/34711037640758",
-  "gid://shopify/MediaImage/34711037673526",
-  "gid://shopify/MediaImage/34711037706294",
-  "gid://shopify/MediaImage/34711037739062",
-  "gid://shopify/MediaImage/34711037771830"
- ],
- "teardrop-elegance": [
-  "gid://shopify/MediaImage/34711038558262",
-  "gid://shopify/MediaImage/34711038591030",
-  "gid://shopify/MediaImage/34711038623798",
-  "gid://shopify/MediaImage/34711038656566",
-  "gid://shopify/MediaImage/34711038689334",
-  "gid://shopify/MediaImage/34711038722102"
- ],
- "small-spark": [
-  "gid://shopify/MediaImage/34711039311926",
-  "gid://shopify/MediaImage/34711039344694",
-  "gid://shopify/MediaImage/34711039377462",
-  "gid://shopify/MediaImage/34711039410230",
-  "gid://shopify/MediaImage/34711039442998",
-  "gid://shopify/MediaImage/34711039475766"
- ],
- "evening-whisper": [
-  "gid://shopify/MediaImage/34711041278006",
-  "gid://shopify/MediaImage/34711041310774",
-  "gid://shopify/MediaImage/34711041343542",
-  "gid://shopify/MediaImage/34711041376310",
-  "gid://shopify/MediaImage/34711041409078",
-  "gid://shopify/MediaImage/34711041441846"
- ],
- "flora-belle": [
-  "gid://shopify/MediaImage/34711041867830",
-  "gid://shopify/MediaImage/34711041900598",
-  "gid://shopify/MediaImage/34711041933366",
-  "gid://shopify/MediaImage/34711041966134",
-  "gid://shopify/MediaImage/34711041998902",
-  "gid://shopify/MediaImage/34711042031670"
- ],
- "quiet-curve": [
-  "gid://shopify/MediaImage/34711042392118",
-  "gid://shopify/MediaImage/34711042424886",
-  "gid://shopify/MediaImage/34711042457654",
-  "gid://shopify/MediaImage/34711042490422",
-  "gid://shopify/MediaImage/34711042523190",
-  "gid://shopify/MediaImage/34711042555958"
- ],
- "petal-radiance": [
-  "gid://shopify/MediaImage/34711042981942",
-  "gid://shopify/MediaImage/34711043014710",
-  "gid://shopify/MediaImage/34711043047478",
-  "gid://shopify/MediaImage/34711043080246",
-  "gid://shopify/MediaImage/34711043113014",
-  "gid://shopify/MediaImage/34711043145782"
- ],
- "contemporary-muse": [
-  "gid://shopify/MediaImage/34711043637302",
-  "gid://shopify/MediaImage/34711043670070",
-  "gid://shopify/MediaImage/34711043702838",
-  "gid://shopify/MediaImage/34711043735606",
-  "gid://shopify/MediaImage/34711043768374",
-  "gid://shopify/MediaImage/34711043801142"
- ],
- "gathering-grace": [
-  "gid://shopify/MediaImage/34290005671990",
-  "gid://shopify/MediaImage/34290005704758",
-  "gid://shopify/MediaImage/34290005737526",
-  "gid://shopify/MediaImage/34290005770294",
-  "gid://shopify/MediaImage/34290005803062",
-  "gid://shopify/MediaImage/34711045111862"
- ],
- "ribbon-diamond-studs": [
-  "gid://shopify/MediaImage/34711689625654",
-  "gid://shopify/MediaImage/34711689658422",
-  "gid://shopify/MediaImage/34711689691190",
-  "gid://shopify/MediaImage/34711689723958",
-  "gid://shopify/MediaImage/34711689756726",
-  "gid://shopify/MediaImage/34711689789494"
- ],
- "hexa-crown-diamond-studs": [
-  "gid://shopify/MediaImage/34711690117174",
-  "gid://shopify/MediaImage/34711690149942",
-  "gid://shopify/MediaImage/34711690182710",
-  "gid://shopify/MediaImage/34711690215478",
-  "gid://shopify/MediaImage/34711690248246",
-  "gid://shopify/MediaImage/34711690281014"
- ],
- "flower-radiance-diamond-studs": [
-  "gid://shopify/MediaImage/34711690641462",
-  "gid://shopify/MediaImage/34711690674230",
-  "gid://shopify/MediaImage/34711690706998",
-  "gid://shopify/MediaImage/34711690739766",
-  "gid://shopify/MediaImage/34711690772534",
-  "gid://shopify/MediaImage/34711690805302"
- ],
- "twilight-duo-diamond-studs": [
-  "gid://shopify/MediaImage/34711691919414",
-  "gid://shopify/MediaImage/34711691952182",
-  "gid://shopify/MediaImage/34711691984950",
-  "gid://shopify/MediaImage/34711692017718",
-  "gid://shopify/MediaImage/34711692050486",
-  "gid://shopify/MediaImage/34711692083254"
- ],
- "diya-diamond-studs": [
-  "gid://shopify/MediaImage/34711693000758",
-  "gid://shopify/MediaImage/34711693033526",
-  "gid://shopify/MediaImage/34711693066294",
-  "gid://shopify/MediaImage/34711693099062",
-  "gid://shopify/MediaImage/34711693131830",
-  "gid://shopify/MediaImage/34711693164598"
- ],
- "blossom-dewdrop-diamond-studs": [
-  "gid://shopify/MediaImage/34711693623350",
-  "gid://shopify/MediaImage/34711693656118",
-  "gid://shopify/MediaImage/34711693688886",
-  "gid://shopify/MediaImage/34711693721654",
-  "gid://shopify/MediaImage/34711693754422",
-  "gid://shopify/MediaImage/34711693787190"
- ],
- "bloom-belle-diamond-studs": [
-  "gid://shopify/MediaImage/34711694245942",
-  "gid://shopify/MediaImage/34711694278710",
-  "gid://shopify/MediaImage/34711694311478",
-  "gid://shopify/MediaImage/34711694344246",
-  "gid://shopify/MediaImage/34711694377014",
-  "gid://shopify/MediaImage/34711694409782"
- ],
- "oval-frame-diamond-studs": [
-  "gid://shopify/MediaImage/34711695786038",
-  "gid://shopify/MediaImage/34711695818806",
-  "gid://shopify/MediaImage/34711695851574",
-  "gid://shopify/MediaImage/34711695884342",
-  "gid://shopify/MediaImage/34711695917110",
-  "gid://shopify/MediaImage/34711695949878"
- ],
- "cresent-leaf-diamond-studs": [
-  "gid://shopify/MediaImage/34711696801846",
-  "gid://shopify/MediaImage/34711696834614",
-  "gid://shopify/MediaImage/34711696867382",
-  "gid://shopify/MediaImage/34711696900150",
-  "gid://shopify/MediaImage/34711696932918",
-  "gid://shopify/MediaImage/34711696965686"
- ],
- "rectangular-frame-diamond-studs": [
-  "gid://shopify/MediaImage/34711697358902",
-  "gid://shopify/MediaImage/34711697391670",
-  "gid://shopify/MediaImage/34711697424438",
-  "gid://shopify/MediaImage/34711697457206",
-  "gid://shopify/MediaImage/34711697489974",
-  "gid://shopify/MediaImage/34711697522742"
- ],
- "half-bloom-diamond-studs": [
-  "gid://shopify/MediaImage/34711698178102",
-  "gid://shopify/MediaImage/34711698210870",
-  "gid://shopify/MediaImage/34711698243638",
-  "gid://shopify/MediaImage/34711698276406",
-  "gid://shopify/MediaImage/34711698309174",
-  "gid://shopify/MediaImage/34711698341942"
- ],
- "infinity-hexagon-diamond-studs": [
-  "gid://shopify/MediaImage/34711700242486",
-  "gid://shopify/MediaImage/34711700275254",
-  "gid://shopify/MediaImage/34711700308022",
-  "gid://shopify/MediaImage/34711700340790",
-  "gid://shopify/MediaImage/34711700373558",
-  "gid://shopify/MediaImage/34711700406326"
- ],
- "dual-bar-diamond-studs": [
-  "gid://shopify/MediaImage/34711701192758",
-  "gid://shopify/MediaImage/34711701225526",
-  "gid://shopify/MediaImage/34711701258294",
-  "gid://shopify/MediaImage/34711701291062",
-  "gid://shopify/MediaImage/34711701323830",
-  "gid://shopify/MediaImage/34711701356598"
- ],
- "bloom-basket-diamond-studs": [
-  "gid://shopify/MediaImage/34711701815350",
-  "gid://shopify/MediaImage/34711701848118",
-  "gid://shopify/MediaImage/34711701880886",
-  "gid://shopify/MediaImage/34711701913654",
-  "gid://shopify/MediaImage/34711701946422",
-  "gid://shopify/MediaImage/34711701979190"
- ],
- "half-and-half-diamond-studs": [
-  "gid://shopify/MediaImage/34711702175798",
-  "gid://shopify/MediaImage/34711702208566",
-  "gid://shopify/MediaImage/34711702241334",
-  "gid://shopify/MediaImage/34711702274102",
-  "gid://shopify/MediaImage/34711702306870",
-  "gid://shopify/MediaImage/34711702339638"
- ],
- "square-mat-diamond-studs": [
-  "gid://shopify/MediaImage/34711702536246",
-  "gid://shopify/MediaImage/34711702569014",
-  "gid://shopify/MediaImage/34711702601782",
-  "gid://shopify/MediaImage/34711702634550",
-  "gid://shopify/MediaImage/34711702667318",
-  "gid://shopify/MediaImage/34711702700086"
- ],
- "tulip-bud-diamond-studs": [
-  "gid://shopify/MediaImage/34711703093302",
-  "gid://shopify/MediaImage/34711703126070",
-  "gid://shopify/MediaImage/34711703158838",
-  "gid://shopify/MediaImage/34711703191606",
-  "gid://shopify/MediaImage/34711703224374",
-  "gid://shopify/MediaImage/34711703257142"
- ],
- "dual-fan-diamond-studs": [
-  "gid://shopify/MediaImage/34711703683126",
-  "gid://shopify/MediaImage/34711703715894",
-  "gid://shopify/MediaImage/34711703748662",
-  "gid://shopify/MediaImage/34711703781430",
-  "gid://shopify/MediaImage/34711703814198",
-  "gid://shopify/MediaImage/34711703846966"
- ],
- "daisy-dream-diamond-studs": [
-  "gid://shopify/MediaImage/34711704272950",
-  "gid://shopify/MediaImage/34711704305718",
-  "gid://shopify/MediaImage/34711704338486",
-  "gid://shopify/MediaImage/34711704371254",
-  "gid://shopify/MediaImage/34711704404022",
-  "gid://shopify/MediaImage/34711704436790"
- ],
- "geo-halo-diamond-studs": [
-  "gid://shopify/MediaImage/34711704895542",
-  "gid://shopify/MediaImage/34711704928310",
-  "gid://shopify/MediaImage/34711704961078",
-  "gid://shopify/MediaImage/34711704993846",
-  "gid://shopify/MediaImage/34711705026614",
-  "gid://shopify/MediaImage/34711705059382"
- ],
- "blooming-rose-diamond-studs": [
-  "gid://shopify/MediaImage/34711705452598",
-  "gid://shopify/MediaImage/34711705485366",
-  "gid://shopify/MediaImage/34711705518134",
-  "gid://shopify/MediaImage/34711705550902",
-  "gid://shopify/MediaImage/34711705583670",
-  "gid://shopify/MediaImage/34711705616438"
- ],
- "halo-star-diamond-studs": [
-  "gid://shopify/MediaImage/34711706140726",
-  "gid://shopify/MediaImage/34711706173494",
-  "gid://shopify/MediaImage/34711706206262",
-  "gid://shopify/MediaImage/34711706239030",
-  "gid://shopify/MediaImage/34711706271798",
-  "gid://shopify/MediaImage/34711706304566"
- ],
- "geo-glow-diamond-studs": [
-  "gid://shopify/MediaImage/34711706796086",
-  "gid://shopify/MediaImage/34711706828854",
-  "gid://shopify/MediaImage/34711706861622",
-  "gid://shopify/MediaImage/34711706894390",
-  "gid://shopify/MediaImage/34711706927158",
-  "gid://shopify/MediaImage/34711706959926"
- ],
- "heartdew-diamond-studs": [
-  "gid://shopify/MediaImage/34711707484214",
-  "gid://shopify/MediaImage/34711707516982",
-  "gid://shopify/MediaImage/34711707549750",
-  "gid://shopify/MediaImage/34711707582518",
-  "gid://shopify/MediaImage/34711707615286",
-  "gid://shopify/MediaImage/34711707648054"
- ],
- "eterna-diamond-studs": [
-  "gid://shopify/MediaImage/34711708074038",
-  "gid://shopify/MediaImage/34711708106806",
-  "gid://shopify/MediaImage/34711708139574",
-  "gid://shopify/MediaImage/34711708172342",
-  "gid://shopify/MediaImage/34711708205110",
-  "gid://shopify/MediaImage/34711708237878"
- ],
- "divya-pushpa-diamond-balis": [
-  "gid://shopify/MediaImage/34711708696630",
-  "gid://shopify/MediaImage/34711708729398",
-  "gid://shopify/MediaImage/34711708762166",
-  "gid://shopify/MediaImage/34711708794934",
-  "gid://shopify/MediaImage/34711708827702",
-  "gid://shopify/MediaImage/34711708860470"
- ],
- "regalia-diamond-studs": [
-  "gid://shopify/MediaImage/34711709319222",
-  "gid://shopify/MediaImage/34711709351990",
-  "gid://shopify/MediaImage/34711709384758",
-  "gid://shopify/MediaImage/34711709417526",
-  "gid://shopify/MediaImage/34711709450294",
-  "gid://shopify/MediaImage/34711709483062"
- ],
- "snow-spring-diamond-studs": [
-  "gid://shopify/MediaImage/34711710105654",
-  "gid://shopify/MediaImage/34711710138422",
-  "gid://shopify/MediaImage/34711710171190",
-  "gid://shopify/MediaImage/34711710203958",
-  "gid://shopify/MediaImage/34711710236726",
-  "gid://shopify/MediaImage/34711710269494"
- ],
- "elegant-arc-diamond-balis": [
-  "gid://shopify/MediaImage/34711710793782",
-  "gid://shopify/MediaImage/34711710826550",
-  "gid://shopify/MediaImage/34711710859318",
-  "gid://shopify/MediaImage/34711710892086",
-  "gid://shopify/MediaImage/34711710924854",
-  "gid://shopify/MediaImage/34711710957622"
- ],
- "celeste-diamond-studs": [
-  "gid://shopify/MediaImage/34711713316918",
-  "gid://shopify/MediaImage/34711713349686",
-  "gid://shopify/MediaImage/34711713382454",
-  "gid://shopify/MediaImage/34711713415222",
-  "gid://shopify/MediaImage/34711713447990",
-  "gid://shopify/MediaImage/34711713480758"
- ],
- "elara-diamond-drops": [
-  "gid://shopify/MediaImage/34711714005046",
-  "gid://shopify/MediaImage/34711714037814",
-  "gid://shopify/MediaImage/34711714070582",
-  "gid://shopify/MediaImage/34711714103350",
-  "gid://shopify/MediaImage/34711714136118",
-  "gid://shopify/MediaImage/34711714168886"
- ],
- "fanora-diamond-studs": [
-  "gid://shopify/MediaImage/34711714857014",
-  "gid://shopify/MediaImage/34711714889782",
-  "gid://shopify/MediaImage/34711714922550",
-  "gid://shopify/MediaImage/34711714955318",
-  "gid://shopify/MediaImage/34711714988086",
-  "gid://shopify/MediaImage/34711715020854"
- ],
- "lustre-diamond-drops": [
-  "gid://shopify/MediaImage/34711715938358",
-  "gid://shopify/MediaImage/34711715971126",
-  "gid://shopify/MediaImage/34711716003894",
-  "gid://shopify/MediaImage/34711716036662",
-  "gid://shopify/MediaImage/34711716069430",
-  "gid://shopify/MediaImage/34711716102198"
- ],
- "pixie-wings-diamond-studs": [
-  "gid://shopify/MediaImage/34711716757558",
-  "gid://shopify/MediaImage/34711716790326",
-  "gid://shopify/MediaImage/34711716823094",
-  "gid://shopify/MediaImage/34711716855862",
-  "gid://shopify/MediaImage/34711716888630",
-  "gid://shopify/MediaImage/34711716921398"
- ],
- "triangle-flora-diamond-drops": [
-  "gid://shopify/MediaImage/34711717806134",
-  "gid://shopify/MediaImage/34711717838902",
-  "gid://shopify/MediaImage/34711717871670",
-  "gid://shopify/MediaImage/34711717904438",
-  "gid://shopify/MediaImage/34711717937206",
-  "gid://shopify/MediaImage/34711717969974"
- ],
- "petal-charm-diamond-studs": [
-  "gid://shopify/MediaImage/34711718756406",
-  "gid://shopify/MediaImage/34711718789174",
-  "gid://shopify/MediaImage/34711718821942",
-  "gid://shopify/MediaImage/34711718854710",
-  "gid://shopify/MediaImage/34711718887478",
-  "gid://shopify/MediaImage/34711718920246"
- ],
- "eternal-spark-diamond-studs": [
-  "gid://shopify/MediaImage/34711719444534",
-  "gid://shopify/MediaImage/34711719477302",
-  "gid://shopify/MediaImage/34711719510070",
-  "gid://shopify/MediaImage/34711719542838",
-  "gid://shopify/MediaImage/34711719575606",
-  "gid://shopify/MediaImage/34711719608374"
- ],
- "square-cluster-diamond-studs": [
-  "gid://shopify/MediaImage/34711720067126",
-  "gid://shopify/MediaImage/34711720099894",
-  "gid://shopify/MediaImage/34711720132662",
-  "gid://shopify/MediaImage/34711720165430",
-  "gid://shopify/MediaImage/34711720198198",
-  "gid://shopify/MediaImage/34711720230966"
- ],
- "flora-bunch-diamond-drops": [
-  "gid://shopify/MediaImage/34711720689718",
-  "gid://shopify/MediaImage/34711720722486",
-  "gid://shopify/MediaImage/34711720755254",
-  "gid://shopify/MediaImage/34711720788022",
-  "gid://shopify/MediaImage/34711720820790",
-  "gid://shopify/MediaImage/34711720853558"
- ],
- "cresent-flora-diamond-drops": [
-  "gid://shopify/MediaImage/34711721312310",
-  "gid://shopify/MediaImage/34711721345078",
-  "gid://shopify/MediaImage/34711721377846",
-  "gid://shopify/MediaImage/34711721410614",
-  "gid://shopify/MediaImage/34711721443382",
-  "gid://shopify/MediaImage/34711721476150"
- ],
- "celestial-charm-cluster-diamond-studs": [
-  "gid://shopify/MediaImage/34711721869366",
-  "gid://shopify/MediaImage/34711721902134",
-  "gid://shopify/MediaImage/34711721934902",
-  "gid://shopify/MediaImage/34711721967670",
-  "gid://shopify/MediaImage/34711722000438",
-  "gid://shopify/MediaImage/34711722033206"
- ],
- "glow-diamond-drops": [
-  "gid://shopify/MediaImage/34711722557494",
-  "gid://shopify/MediaImage/34711722590262",
-  "gid://shopify/MediaImage/34711722623030",
-  "gid://shopify/MediaImage/34711722655798",
-  "gid://shopify/MediaImage/34711722688566",
-  "gid://shopify/MediaImage/34711722721334"
- ],
- "ruby-pear-diamond-studs": [
-  "gid://shopify/MediaImage/34711723147318",
-  "gid://shopify/MediaImage/34711723180086",
-  "gid://shopify/MediaImage/34711723212854",
-  "gid://shopify/MediaImage/34711723245622",
-  "gid://shopify/MediaImage/34711723278390",
-  "gid://shopify/MediaImage/34711723311158"
- ],
- "bloom-aura-diamond-studs": [
-  "gid://shopify/MediaImage/34711723737142",
-  "gid://shopify/MediaImage/34711723769910",
-  "gid://shopify/MediaImage/34711723802678",
-  "gid://shopify/MediaImage/34711723835446",
-  "gid://shopify/MediaImage/34711723868214",
-  "gid://shopify/MediaImage/34711723900982"
- ],
- "starlight-petal-diamond-studs": [
-  "gid://shopify/MediaImage/34711724392502",
-  "gid://shopify/MediaImage/34711724425270",
-  "gid://shopify/MediaImage/34711724458038",
-  "gid://shopify/MediaImage/34711724490806",
-  "gid://shopify/MediaImage/34711724523574",
-  "gid://shopify/MediaImage/34711724556342"
- ],
- "infinity-spiral-diamond-studs": [
-  "gid://shopify/MediaImage/34711725015094",
-  "gid://shopify/MediaImage/34711725047862",
-  "gid://shopify/MediaImage/34711725080630",
-  "gid://shopify/MediaImage/34711725113398",
-  "gid://shopify/MediaImage/34711725146166",
-  "gid://shopify/MediaImage/34711725178934"
- ],
- "duo-buds-diamond-drops": [
-  "gid://shopify/MediaImage/34711725506614",
-  "gid://shopify/MediaImage/34711725539382",
-  "gid://shopify/MediaImage/34711725572150",
-  "gid://shopify/MediaImage/34711725604918",
-  "gid://shopify/MediaImage/34711725637686",
-  "gid://shopify/MediaImage/34711725670454"
- ],
- "flora-symmetry-diamond-drops": [
-  "gid://shopify/MediaImage/34711726194742",
-  "gid://shopify/MediaImage/34711726227510",
-  "gid://shopify/MediaImage/34711726260278",
-  "gid://shopify/MediaImage/34711726293046",
-  "gid://shopify/MediaImage/34711726325814",
-  "gid://shopify/MediaImage/34711726358582"
- ],
- "cascade-curve-diamond-drops": [
-  "gid://shopify/MediaImage/34711726817334",
-  "gid://shopify/MediaImage/34711726850102",
-  "gid://shopify/MediaImage/34711726882870",
-  "gid://shopify/MediaImage/34711726915638",
-  "gid://shopify/MediaImage/34711726948406",
-  "gid://shopify/MediaImage/34711726981174"
- ],
- "daisy-drop-diamond-balis": [
-  "gid://shopify/MediaImage/34711727407158",
-  "gid://shopify/MediaImage/34711727439926",
-  "gid://shopify/MediaImage/34711727472694",
-  "gid://shopify/MediaImage/34711727505462",
-  "gid://shopify/MediaImage/34711727538230",
-  "gid://shopify/MediaImage/34711727570998"
- ],
- "petal-glow-diamond-studs": [
-  "gid://shopify/MediaImage/34711727996982",
-  "gid://shopify/MediaImage/34711728029750",
-  "gid://shopify/MediaImage/34711728062518",
-  "gid://shopify/MediaImage/34711728095286",
-  "gid://shopify/MediaImage/34711728128054",
-  "gid://shopify/MediaImage/34711728160822"
- ],
- "traditional-diamond-drops": [
-  "gid://shopify/MediaImage/34711728816182",
-  "gid://shopify/MediaImage/34711728848950",
-  "gid://shopify/MediaImage/34711728881718",
-  "gid://shopify/MediaImage/34711728914486",
-  "gid://shopify/MediaImage/34711728947254",
-  "gid://shopify/MediaImage/34711728980022"
- ],
- "nova-bloom-diamond-balis": [
-  "gid://shopify/MediaImage/34711731503158",
-  "gid://shopify/MediaImage/34711731535926",
-  "gid://shopify/MediaImage/34711731568694",
-  "gid://shopify/MediaImage/34711731601462",
-  "gid://shopify/MediaImage/34711731634230",
-  "gid://shopify/MediaImage/34711731666998"
- ],
- "flutter-down-diamond-drops": [
-  "gid://shopify/MediaImage/34711732125750",
-  "gid://shopify/MediaImage/34711732158518",
-  "gid://shopify/MediaImage/34711732191286",
-  "gid://shopify/MediaImage/34711732224054",
-  "gid://shopify/MediaImage/34711732256822",
-  "gid://shopify/MediaImage/34711732289590"
- ],
- "floral-grace-diamond-balis": [
-  "gid://shopify/MediaImage/34711732912182",
-  "gid://shopify/MediaImage/34711732944950",
-  "gid://shopify/MediaImage/34711732977718",
-  "gid://shopify/MediaImage/34711733010486",
-  "gid://shopify/MediaImage/34711733043254",
-  "gid://shopify/MediaImage/34711733076022"
- ],
- "bell-charm-diamond-drops": [
-  "gid://shopify/MediaImage/34711733633078",
-  "gid://shopify/MediaImage/34711733665846",
-  "gid://shopify/MediaImage/34711733698614",
-  "gid://shopify/MediaImage/34711733731382",
-  "gid://shopify/MediaImage/34711733764150",
-  "gid://shopify/MediaImage/34711733796918"
- ],
- "assymetry-diamond-drops": [
-  "gid://shopify/MediaImage/34711735926838",
-  "gid://shopify/MediaImage/34711735959606",
-  "gid://shopify/MediaImage/34711735992374",
-  "gid://shopify/MediaImage/34711736025142",
-  "gid://shopify/MediaImage/34711736057910",
-  "gid://shopify/MediaImage/34711736090678"
- ],
- "grace-curve-diamond-balis": [
-  "gid://shopify/MediaImage/34711736778806",
-  "gid://shopify/MediaImage/34711736811574",
-  "gid://shopify/MediaImage/34711736844342",
-  "gid://shopify/MediaImage/34711736877110",
-  "gid://shopify/MediaImage/34711736909878",
-  "gid://shopify/MediaImage/34711736942646"
- ],
- "leaf-bunch-diamond-drops": [
-  "gid://shopify/MediaImage/34711737335862",
-  "gid://shopify/MediaImage/34711737368630",
-  "gid://shopify/MediaImage/34711737401398",
-  "gid://shopify/MediaImage/34711737434166",
-  "gid://shopify/MediaImage/34711737466934",
-  "gid://shopify/MediaImage/34711737499702"
+ "blueleaf-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838050177078",
+  "gid://shopify/MediaImage/34838050209846",
+  "gid://shopify/MediaImage/34838050242614",
+  "gid://shopify/MediaImage/34838050275382",
+  "gid://shopify/MediaImage/34838050308150",
+  "gid://shopify/MediaImage/34838050340918"
+ ],
+ "celeste-glow-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838053945398",
+  "gid://shopify/MediaImage/34838053978166",
+  "gid://shopify/MediaImage/34838054010934",
+  "gid://shopify/MediaImage/34838054043702",
+  "gid://shopify/MediaImage/34838054076470",
+  "gid://shopify/MediaImage/34838054109238"
+ ],
+ "click-charm-square-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838058860598",
+  "gid://shopify/MediaImage/34838058893366",
+  "gid://shopify/MediaImage/34838058926134",
+  "gid://shopify/MediaImage/34838058958902",
+  "gid://shopify/MediaImage/34838058991670",
+  "gid://shopify/MediaImage/34838059024438"
+ ],
+ "click-charm-flower-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838062104630",
+  "gid://shopify/MediaImage/34838062137398",
+  "gid://shopify/MediaImage/34838062170166",
+  "gid://shopify/MediaImage/34838062202934",
+  "gid://shopify/MediaImage/34838062235702",
+  "gid://shopify/MediaImage/34838062268470"
+ ],
+ "eternal-spark-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838065053750",
+  "gid://shopify/MediaImage/34838065086518",
+  "gid://shopify/MediaImage/34838065119286",
+  "gid://shopify/MediaImage/34838065152054",
+  "gid://shopify/MediaImage/34838065184822",
+  "gid://shopify/MediaImage/34838065217590"
+ ],
+ "everyday-grace-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838067347510",
+  "gid://shopify/MediaImage/34838067380278",
+  "gid://shopify/MediaImage/34838067413046",
+  "gid://shopify/MediaImage/34838067445814",
+  "gid://shopify/MediaImage/34838067478582",
+  "gid://shopify/MediaImage/34838067511350"
+ ],
+ "emerald-envy-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838070231094",
+  "gid://shopify/MediaImage/34838070263862",
+  "gid://shopify/MediaImage/34838070296630",
+  "gid://shopify/MediaImage/34838070329398",
+  "gid://shopify/MediaImage/34838070362166",
+  "gid://shopify/MediaImage/34838070394934"
+ ],
+ "twinkle-line-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838071640118",
+  "gid://shopify/MediaImage/34838071672886",
+  "gid://shopify/MediaImage/34838071705654",
+  "gid://shopify/MediaImage/34838071738422",
+  "gid://shopify/MediaImage/34838071771190",
+  "gid://shopify/MediaImage/34838071803958"
+ ],
+ "bloom-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838073376822",
+  "gid://shopify/MediaImage/34838073409590",
+  "gid://shopify/MediaImage/34838073442358",
+  "gid://shopify/MediaImage/34838073475126",
+  "gid://shopify/MediaImage/34838073507894",
+  "gid://shopify/MediaImage/34838073540662"
+ ],
+ "sapphire-halo-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838075539510",
+  "gid://shopify/MediaImage/34838075572278",
+  "gid://shopify/MediaImage/34838075605046",
+  "gid://shopify/MediaImage/34838075637814",
+  "gid://shopify/MediaImage/34838075670582",
+  "gid://shopify/MediaImage/34838075703350"
+ ],
+ "luxe-line-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838078750774",
+  "gid://shopify/MediaImage/34838078783542",
+  "gid://shopify/MediaImage/34838078816310",
+  "gid://shopify/MediaImage/34838078849078",
+  "gid://shopify/MediaImage/34838078881846",
+  "gid://shopify/MediaImage/34838078914614"
+ ],
+ "spark-bolt-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838080553014",
+  "gid://shopify/MediaImage/34838080585782",
+  "gid://shopify/MediaImage/34838080618550",
+  "gid://shopify/MediaImage/34838080651318",
+  "gid://shopify/MediaImage/34838080684086",
+  "gid://shopify/MediaImage/34838080716854"
+ ],
+ "sapphire-radiance-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838082453558",
+  "gid://shopify/MediaImage/34838082486326",
+  "gid://shopify/MediaImage/34838082519094",
+  "gid://shopify/MediaImage/34838082551862",
+  "gid://shopify/MediaImage/34838082584630",
+  "gid://shopify/MediaImage/34838082617398"
+ ],
+ "aurora-elegance-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838084255798",
+  "gid://shopify/MediaImage/34838084288566",
+  "gid://shopify/MediaImage/34838084321334",
+  "gid://shopify/MediaImage/34838084354102",
+  "gid://shopify/MediaImage/34838084386870",
+  "gid://shopify/MediaImage/34838084419638"
+ ],
+ "ruby-royale-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838085632054",
+  "gid://shopify/MediaImage/34838085664822",
+  "gid://shopify/MediaImage/34838085697590",
+  "gid://shopify/MediaImage/34838085730358",
+  "gid://shopify/MediaImage/34838085763126",
+  "gid://shopify/MediaImage/34838085795894"
+ ],
+ "swirl-sparkle-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838087303222",
+  "gid://shopify/MediaImage/34838087335990",
+  "gid://shopify/MediaImage/34838087368758",
+  "gid://shopify/MediaImage/34838087401526",
+  "gid://shopify/MediaImage/34838087434294",
+  "gid://shopify/MediaImage/34838087467062"
+ ],
+ "royal-splendour-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838089007158",
+  "gid://shopify/MediaImage/34838089039926",
+  "gid://shopify/MediaImage/34838089072694",
+  "gid://shopify/MediaImage/34838089105462",
+  "gid://shopify/MediaImage/34838089138230",
+  "gid://shopify/MediaImage/34838089170998"
+ ],
+ "green-goddess-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838089891894",
+  "gid://shopify/MediaImage/34838089924662",
+  "gid://shopify/MediaImage/34838089957430",
+  "gid://shopify/MediaImage/34838089990198",
+  "gid://shopify/MediaImage/34838090022966",
+  "gid://shopify/MediaImage/34838090055734"
+ ],
+ "dazzle-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838090973238",
+  "gid://shopify/MediaImage/34838091006006",
+  "gid://shopify/MediaImage/34838091038774",
+  "gid://shopify/MediaImage/34838091071542",
+  "gid://shopify/MediaImage/34838091104310",
+  "gid://shopify/MediaImage/34838091137078"
+ ],
+ "knot-glow-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838092087350",
+  "gid://shopify/MediaImage/34838092120118",
+  "gid://shopify/MediaImage/34838092152886",
+  "gid://shopify/MediaImage/34838092185654",
+  "gid://shopify/MediaImage/34838092218422",
+  "gid://shopify/MediaImage/34838092251190"
+ ],
+ "serene-luxe-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838093070390",
+  "gid://shopify/MediaImage/34838093103158",
+  "gid://shopify/MediaImage/34838093135926",
+  "gid://shopify/MediaImage/34838093168694",
+  "gid://shopify/MediaImage/34838093201462",
+  "gid://shopify/MediaImage/34838093234230"
+ ],
+ "regal-square-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838095134774",
+  "gid://shopify/MediaImage/34838095167542",
+  "gid://shopify/MediaImage/34838095200310",
+  "gid://shopify/MediaImage/34838095233078",
+  "gid://shopify/MediaImage/34838095265846",
+  "gid://shopify/MediaImage/34838095298614"
+ ],
+ "classsic-tennis-diamond-bracelet": [
+  "gid://shopify/MediaImage/34838095691830",
+  "gid://shopify/MediaImage/34838095724598",
+  "gid://shopify/MediaImage/34838095757366",
+  "gid://shopify/MediaImage/34838095790134",
+  "gid://shopify/MediaImage/34838095822902",
+  "gid://shopify/MediaImage/34838095855670"
  ]
 }
