@@ -2,7 +2,7 @@ name: Sync gold prices
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # every 30 minutes (GitHub may delay runs by a few minutes)
+    - cron: "*/10 * * * *"   # every 10 minutes (GitHub may delay runs)
   workflow_dispatch:
     inputs:
       dry_run:
