@@ -1,2 +1,4 @@
-SCRIPT=reorder-diamond
-DRY_RUN=false
+SCRIPT=ring-zip-attach
+DRIVE_ID=1zRSG5pFnfssPODbIbSZTHf5fGzzRZOih
+PRODUCT_QUERY=status:active
+DRY_RUN=true
