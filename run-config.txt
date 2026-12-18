@@ -1,2 +1,2 @@
-SCRIPT=reorder-purity
+SCRIPT=reorder-diamond
 DRY_RUN=false
