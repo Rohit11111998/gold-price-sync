@@ -59,7 +59,7 @@ export async function getToken() {
   return (token = j.access_token);
 }
 
-export async function gql(query, variables = {}, tries = 4) {
+export async function gql(query, variables = {}, tries = 8) {
   const t = await getToken();
   for (let i = 0; i < tries; i++) {
     const r = await fetch(`https://${CFG.shop}/admin/api/${CFG.apiVersion}/graphql.json`, {
