@@ -142,9 +142,28 @@ export async function getRates() {
 
   let gold24g = (xau / OZ_G) * fx * (1 + CFG.goldPremiumPct / 100);
   let silverG = (xag / OZ_G) * fx * (1 + CFG.silverPremiumPct / 100);
+  // Store-owner adjustment, edited in Shopify admin: Content > Metaobjects > Gold rate settings.
+  // Rs per gram added to the 24K rate and Rs per kg added to silver (before GST). Same values the theme uses.
+  const adj = await getRateAdjust();
+  gold24g += adj.goldPerG;
+  silverG += adj.silverPerKg / 1000;
+  if (adj.goldPerG || adj.silverPerKg) src += ` + adjust gold ${adj.goldPerG}/g silver ${adj.silverPerKg}/kg`;
   if (CFG.manualGold24k10g > 0) { gold24g = CFG.manualGold24k10g / 10; src = 'manual'; }
   if (CFG.manualSilverKg > 0) silverG = CFG.manualSilverKg / 1000;
   return { gold24g, silverG, xauUsdOz: xau, xagUsdOz: xag, fx, currency: cur, src };
+}
+
+async function getRateAdjust() {
+  try {
+    const d = await gql(`{ metaobjectByHandle(handle: { type: "vv_rate_settings", handle: "main" }) {
+      g: field(key: "gold_adjust_per_g") { value } s: field(key: "silver_adjust_per_kg") { value } } }`);
+    const m = d.metaobjectByHandle;
+    const n = v => { const x = parseFloat(v); return Number.isFinite(x) && Math.abs(x) < 100000 ? x : 0; };
+    return { goldPerG: n(m?.g?.value), silverPerKg: n(m?.s?.value) };
+  } catch (e) {
+    console.warn('Could not read Gold rate settings (rate adjustment), using 0:', e.message);
+    return { goldPerG: 0, silverPerKg: 0 };
+  }
 }
 
 // ---------- Price formula ----------
