@@ -43,3 +43,12 @@ jobs:
           CLEAR_COMPARE_AT: ${{ vars.CLEAR_COMPARE_AT }}
           GOLD_RATE_24K_PER_10G: ${{ vars.GOLD_RATE_24K_PER_10G }}
           SILVER_RATE_PER_KG: ${{ vars.SILVER_RATE_PER_KG }}
+      - name: Keep products without images at the end of collections
+        run: node src/sort-collections.js
+        continue-on-error: true
+        env:
+          SHOPIFY_SHOP: ${{ secrets.SHOPIFY_SHOP }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          SHOPIFY_ACCESS_TOKEN: ${{ secrets.SHOPIFY_ACCESS_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
