@@ -161,7 +161,8 @@ async function getRateAdjust() {
       g: field(key: "gold_adjust_per_g") { value } s: field(key: "silver_adjust_per_kg") { value } } }`);
     const m = d.metaobjectByHandle;
     if (m) return { goldPerG: n(m.g?.value), silverPerKg: n(m.s?.value) };
-  } catch { /* fall through */ }
+    console.warn('Gold rate settings not visible via Admin API:', JSON.stringify(d));
+  } catch (e) { console.warn('Gold rate settings Admin API error:', e.message); }
   // 2) Public storefront JSON rendered by the theme template page.rate-adjust.liquid
   try {
     const r = await fetch(`https://${CFG.shop}/pages/bullion?view=rate-adjust&t=${Date.now()}`, { redirect: 'follow' });
