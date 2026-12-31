@@ -188,9 +188,7 @@ export function calcPrice(spec, rates) {
   const metalValue = w * base * pf;
   const mv = parseFloat(spec.making_value) || 0;
   const mt = (spec.making_type || 'percent').toLowerCase();
-  // Percent making charges = 24K gold rate (fine silver rate for silver) x net weight x making %, as the store charges it
-  const fineRate = metal === 'silver' ? rates.silverG : rates.gold24g;
-  const making = mt === 'flat' ? mv : mt === 'per_gram' ? mv * w : w * fineRate * mv / 100;
+  const making = mt === 'flat' ? mv : mt === 'per_gram' ? mv * w : metalValue * mv / 100;
   const extra = parseFloat(spec.extra_cost) || 0;
   let price = metalValue + making + extra;
   if (CFG.pricesIncludeGst) price *= 1 + CFG.gstPct / 100;
