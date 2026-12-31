@@ -25,7 +25,7 @@ export const CFG = {
   currency: env('STORE_CURRENCY', 'INR'),
   goldPremiumPct: num('GOLD_PREMIUM_PCT', 16.33),   // calibrated 31 Dec: 24K = Rs 12,850/g incl GST at spot $3,556      // import duty / local premium over international spot
   silverPremiumPct: num('SILVER_PREMIUM_PCT', 19.04),   // keep equal to the theme gold rate bar
-  manualGold24k10g: num('GOLD_RATE_24K_PER_10G', 0),   // >0 fixes the 24K rate per 10g excl. GST (0 = live)
+  manualGold24k10g: num('GOLD_RATE_24K_PER_10G', 124757.28),   // products FIXED: 24K Rs 12,850/g incl GST -> 14KT Rs 7,485/g excl GST (client). 0 = live
   manualSilverKg: num('SILVER_RATE_PER_KG', 0),
   gstPct: num('GST_PCT', 3),
   pricesIncludeGst: bool('PRICES_INCLUDE_GST', true),
