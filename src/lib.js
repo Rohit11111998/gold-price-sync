@@ -38,7 +38,7 @@ export const CFG = {
 
 export const NS = 'pricing';
 export const OZ_G = 31.1034768;
-export const PURITY = { '24K': 0.999, '23K': 0.958, '22K': 0.916, '20K': 0.833, '18K': 0.75, '14K': 0.585, '10K': 0.417, '999': 0.999, '925': 0.925, '900': 0.9 };
+export const PURITY = { '24K': 0.999, '23K': 0.958, '22K': 0.916, '20K': 0.833, '18K': 0.75, '14K': 0.5994, /* store sells 14KT at 60% of the 24K rate (0.60 x 0.999) */ '10K': 0.417, '999': 0.999, '925': 0.925, '900': 0.9 };
 
 export const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -188,9 +188,8 @@ export function calcPrice(spec, rates) {
   const metalValue = w * base * pf;
   const mv = parseFloat(spec.making_value) || 0;
   const mt = (spec.making_type || 'percent').toLowerCase();
-  // Percent making charges = 24K gold rate (fine silver rate for silver) x net weight x making %, as the store charges it
-  const fineRate = metal === 'silver' ? rates.silverG : rates.gold24g;
-  const making = mt === 'flat' ? mv : mt === 'per_gram' ? mv * w : w * fineRate * mv / 100;
+  // Percent making charges = making % of the gold value (purity rate x net weight)
+  const making = mt === 'flat' ? mv : mt === 'per_gram' ? mv * w : metalValue * mv / 100;
   const extra = parseFloat(spec.extra_cost) || 0;
   let price = metalValue + making + extra;
   if (CFG.pricesIncludeGst) price *= 1 + CFG.gstPct / 100;
