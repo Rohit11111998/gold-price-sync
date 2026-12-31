@@ -23,9 +23,9 @@ export const CFG = {
   apiVersion: env('SHOPIFY_API_VERSION', '2026-07'),
   tag: env('PRODUCT_TAG', 'gold-priced'),          // only products with this tag are repriced
   currency: env('STORE_CURRENCY', 'INR'),
-  goldPremiumPct: num('GOLD_PREMIUM_PCT', 16.21),      // import duty / local premium over international spot
+  goldPremiumPct: num('GOLD_PREMIUM_PCT', 16.33),   // calibrated 31 Dec: 24K = Rs 12,850/g incl GST at spot $3,556      // import duty / local premium over international spot
   silverPremiumPct: num('SILVER_PREMIUM_PCT', 19.04),   // keep equal to the theme gold rate bar
-  manualGold24k10g: num('GOLD_RATE_24K_PER_10G', 124757.28),   // FIXED for now: Rs 12,850/g incl. 3% GST (client). Set 0 to go back to live
+  manualGold24k10g: num('GOLD_RATE_24K_PER_10G', 0),   // >0 fixes the 24K rate per 10g excl. GST (0 = live)
   manualSilverKg: num('SILVER_RATE_PER_KG', 0),
   gstPct: num('GST_PCT', 3),
   pricesIncludeGst: bool('PRICES_INCLUDE_GST', true),
