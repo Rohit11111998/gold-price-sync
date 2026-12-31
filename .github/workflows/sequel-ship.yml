@@ -2,13 +2,15 @@ name: Sequel shipments
 
 on:
   schedule:
-    - cron: "*/15 3-16 * * *"   # every 15 min, 08:30–22:15 IST
+    - cron: "*/15 3-16 * * *"   # backup only: GitHub runs this a few times a day at best
+  # Main trigger: cron-job.org calls the workflow_dispatch API every 15 min (books for real).
+  # Tick "Preview only" when running it by hand to see payloads without booking.
   workflow_dispatch:
     inputs:
       dry_run:
         description: "Preview only (no booking)"
         type: boolean
-        default: true
+        default: false
 
 concurrency: { group: sequel-ship, cancel-in-progress: false }
 
