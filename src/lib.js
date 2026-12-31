@@ -154,12 +154,19 @@ export async function getRates() {
 }
 
 async function getRateAdjust() {
+  const n = v => { const x = parseFloat(v); return Number.isFinite(x) && Math.abs(x) < 100000 ? x : 0; };
+  // 1) Admin API (works if the app has read_metaobjects)
   try {
     const d = await gql(`{ metaobjectByHandle(handle: { type: "vv_rate_settings", handle: "main" }) {
       g: field(key: "gold_adjust_per_g") { value } s: field(key: "silver_adjust_per_kg") { value } } }`);
     const m = d.metaobjectByHandle;
-    const n = v => { const x = parseFloat(v); return Number.isFinite(x) && Math.abs(x) < 100000 ? x : 0; };
-    return { goldPerG: n(m?.g?.value), silverPerKg: n(m?.s?.value) };
+    if (m) return { goldPerG: n(m.g?.value), silverPerKg: n(m.s?.value) };
+  } catch { /* fall through */ }
+  // 2) Public storefront JSON rendered by the theme template page.rate-adjust.liquid
+  try {
+    const r = await fetch(`https://${CFG.shop}/pages/bullion?view=rate-adjust&t=${Date.now()}`, { redirect: 'follow' });
+    const j = JSON.parse((await r.text()).trim());
+    return { goldPerG: n(j.gold_adjust_per_g), silverPerKg: n(j.silver_adjust_per_kg) };
   } catch (e) {
     console.warn('Could not read Gold rate settings (rate adjustment), using 0:', e.message);
     return { goldPerG: 0, silverPerKg: 0 };
