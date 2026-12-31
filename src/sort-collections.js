@@ -1,7 +1,7 @@
 // Keeps products WITHOUT images at the end of every collection.
 // Each collection keeps its original order (e.g. Best selling) for products with images;
 // image-less products follow in the same order. The original sort is remembered in the
-// collection metafield vv.base_sort, and the collection is switched to Manual so Shopify uses our order.
+// collection metafield vvsort.base_sort, and the collection is switched to Manual so Shopify uses our order.
 import { CFG, gql, sleep } from './lib.js';
 
 const SKIP = new Set((process.env.SORT_SKIP || 'frontpage').split(',').map(s => s.trim()).filter(Boolean));
@@ -12,7 +12,7 @@ async function allCollections() {
   const out = []; let after = null;
   do {
     const d = await gql(`query($a:String){ collections(first:100, after:$a){ nodes{ id handle title sortOrder
-      base: metafield(namespace:"vv", key:"base_sort"){ value } } pageInfo{ hasNextPage endCursor } } }`, { a: after });
+      base: metafield(namespace:"vvsort", key:"base_sort"){ value } } pageInfo{ hasNextPage endCursor } } }`, { a: after });
     out.push(...d.collections.nodes);
     after = d.collections.pageInfo.hasNextPage ? d.collections.pageInfo.endCursor : null;
   } while (after);
@@ -41,7 +41,7 @@ for (const c of await allCollections()) {
       base = c.sortOrder;
       if (!CFG.dryRun) {
         const r = await gql(`mutation($m:[MetafieldsSetInput!]!){ metafieldsSet(metafields:$m){ userErrors{ message } } }`,
-          { m: [{ ownerId: c.id, namespace: 'vv', key: 'base_sort', type: 'single_line_text_field', value: base }] });
+          { m: [{ ownerId: c.id, namespace: 'vvsort', key: 'base_sort', type: 'single_line_text_field', value: base }] });
         if (r.metafieldsSet.userErrors.length) throw new Error(JSON.stringify(r.metafieldsSet.userErrors));
       }
     }
